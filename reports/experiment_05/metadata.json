@@ -1,0 +1,19 @@
+{
+  "experiment": "05",
+  "source": "reports\\experiment_04\\predictions.csv",
+  "source_sha256": "4879e2783940b5adee10817b8665405a3a3ebb28ccff8c14db5f7d52135cce06",
+  "code_sha256": "a4177f601f70d8ab3d20f7a7fd891e454a02f3d808d9a8d63185e761468aa782",
+  "ranking": "points-only average rank; no official tie-breaks",
+  "models": [
+    "fixed_goals_draw",
+    "fixed_goals_original",
+    "fixed_xg_draw",
+    "fixed_xg_original",
+    "ppg",
+    "tuned_goals_draw",
+    "tuned_goals_original",
+    "tuned_xg_draw",
+    "tuned_xg_original"
+  ],
+  "rows": 8460
+}
