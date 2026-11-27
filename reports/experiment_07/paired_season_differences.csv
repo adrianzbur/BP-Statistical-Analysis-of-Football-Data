@@ -1,0 +1,251 @@
+league,season,fold,candidate_loss,reference_loss,teams,delta,family,source,metric,phase,candidate,reference
+Bundesliga,2014,1,3.680026230057676,6.0,18,-2.319973769942324,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Bundesliga,2015,1,3.36425363465263,4.277777777777778,18,-0.9135241431251475,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Bundesliga,2016,2,4.893906312245213,6.444444444444445,18,-1.5505381321992315,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Bundesliga,2017,2,4.785008511157513,5.166666666666667,18,-0.38165815550915383,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Bundesliga,2018,3,5.2173079456116955,4.388888888888889,18,0.8284190567228062,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Bundesliga,2019,3,4.705758928523043,5.888888888888889,18,-1.1831299603658465,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Bundesliga,2020,4,4.68425107142309,5.166666666666667,18,-0.4824155952435767,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Bundesliga,2021,4,4.357268931072639,5.5,18,-1.142731068927361,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Bundesliga,2022,5,4.435955218896319,4.277777777777778,18,0.15817744111854104,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Bundesliga,2023,5,4.362508202884058,4.611111111111111,18,-0.24860290822705267,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+EPL,2014,1,5.390740060553338,6.55,20,-1.1592599394466614,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+EPL,2015,1,6.717616574657036,6.75,20,-0.03238342534296379,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+EPL,2016,2,4.509454255184361,5.6,20,-1.090545744815639,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+EPL,2017,2,5.061370220218427,6.25,20,-1.1886297797815732,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+EPL,2018,3,5.012698710479027,6.95,20,-1.9373012895209731,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+EPL,2019,3,3.5957290528536587,5.7,20,-2.1042709471463414,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+EPL,2020,4,3.955601339300844,6.05,20,-2.094398660699156,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+EPL,2021,4,4.73714416451355,4.5,20,0.23714416451355014,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+EPL,2022,5,4.882309472392835,6.05,20,-1.1676905276071645,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+EPL,2023,5,5.662122910947771,6.0,20,-0.33787708905222935,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+La liga,2014,1,6.278173569748694,6.85,20,-0.5718264302513054,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+La liga,2015,1,6.117260656199134,6.4,20,-0.2827393438008663,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+La liga,2016,2,4.895849298033244,5.45,20,-0.5541507019667558,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+La liga,2017,2,5.08879595590121,4.3,20,0.7887959559012101,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+La liga,2018,3,4.666575008848436,5.3,20,-0.6334249911515641,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+La liga,2019,3,3.1807894811777757,4.15,20,-0.9692105188222246,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+La liga,2020,4,5.830634949379833,6.35,20,-0.5193650506201664,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+La liga,2021,4,4.3275180682532035,7.05,20,-2.7224819317467963,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+La liga,2022,5,5.249153872363115,5.35,20,-0.10084612763688483,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+La liga,2023,5,4.635222313010447,6.35,20,-1.714777686989553,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+RFPL,2014,1,4.614213434405172,6.1875,16,-1.5732865655948283,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+RFPL,2015,1,4.309290700527264,4.6875,16,-0.3782092994727364,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+RFPL,2016,2,3.9651773037467897,5.3125,16,-1.3473226962532103,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+RFPL,2017,2,5.328867313677156,5.5625,16,-0.23363268632284395,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+RFPL,2018,3,4.859473699547145,4.0,16,0.859473699547145,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+RFPL,2019,3,3.304522972594076,5.0625,16,-1.757977027405924,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+RFPL,2020,4,6.296336200057388,7.0,16,-0.7036637999426123,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+RFPL,2021,4,3.4585990793886667,3.8125,16,-0.35390092061133327,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+RFPL,2022,5,4.283301166048091,4.8125,16,-0.5291988339519094,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+RFPL,2023,5,4.749790658252068,5.5,16,-0.7502093417479321,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Serie A,2014,1,3.923284757497077,5.0,20,-1.0767152425029232,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Serie A,2015,1,4.5855796569907765,6.25,20,-1.6644203430092235,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Serie A,2016,2,4.810042888521933,5.3,20,-0.4899571114780672,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Serie A,2017,2,4.509460229788694,5.95,20,-1.4405397702113065,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Serie A,2018,3,5.067077974096558,7.7,20,-2.632922025903442,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Serie A,2019,3,4.715632864178326,8.05,20,-3.334367135821675,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Serie A,2020,4,6.2563609336361585,5.25,20,1.0063609336361585,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Serie A,2021,4,4.29526262148655,5.5,20,-1.2047373785134496,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Serie A,2022,5,5.060337602053117,6.4,20,-1.3396623979468831,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Serie A,2023,5,5.4489777524578376,5.9,20,-0.4510222475421628,points_vs_ppg,04,mae,50,tuned_xg_draw,ppg
+Bundesliga,2014,1,3.680026230057676,3.819021678350822,18,-0.13899544829314614,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Bundesliga,2015,1,3.36425363465263,4.170993215838491,18,-0.8067395811858611,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Bundesliga,2016,2,4.893906312245213,6.114841641655517,18,-1.2209353294103042,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Bundesliga,2017,2,4.785008511157513,5.385589948631103,18,-0.6005814374735898,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Bundesliga,2018,3,5.2173079456116955,5.177435136009261,18,0.03987280960243478,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Bundesliga,2019,3,4.705758928523043,5.497423938176514,18,-0.791665009653471,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Bundesliga,2020,4,4.68425107142309,5.490125869251587,18,-0.8058747978284968,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Bundesliga,2021,4,4.357268931072639,5.139246578735905,18,-0.7819776476632665,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Bundesliga,2022,5,4.435955218896319,5.197679850755395,18,-0.7617246318590762,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Bundesliga,2023,5,4.362508202884058,4.766559767233982,18,-0.40405156434992406,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+EPL,2014,1,5.390740060553338,6.076299067291623,20,-0.6855590067382842,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+EPL,2015,1,6.717616574657036,7.469023230745324,20,-0.7514066560882879,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+EPL,2016,2,4.509454255184361,5.508654657552013,20,-0.9992004023676522,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+EPL,2017,2,5.061370220218427,5.8443284760964245,20,-0.7829582558779977,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+EPL,2018,3,5.012698710479027,5.532932108085015,20,-0.5202333976059883,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+EPL,2019,3,3.5957290528536587,3.962673425914751,20,-0.3669443730610924,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+EPL,2020,4,3.955601339300844,4.716546255971542,20,-0.7609449166706979,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+EPL,2021,4,4.73714416451355,5.335631747783006,20,-0.5984875832694563,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+EPL,2022,5,4.882309472392835,5.94918067376027,20,-1.0668712013674346,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+EPL,2023,5,5.662122910947771,4.910252374631299,20,0.7518705363164715,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+La liga,2014,1,6.278173569748694,6.888348516235512,20,-0.6101749464868176,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+La liga,2015,1,6.117260656199134,7.12394703494688,20,-1.0066863787477462,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+La liga,2016,2,4.895849298033244,4.155436305050148,20,0.7404129929830967,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+La liga,2017,2,5.08879595590121,5.237390258337837,20,-0.14859430243662697,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+La liga,2018,3,4.666575008848436,4.399292372365659,20,0.2672826364827765,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+La liga,2019,3,3.1807894811777757,3.8986681804134884,20,-0.7178786992357127,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+La liga,2020,4,5.830634949379833,6.4048696284766695,20,-0.5742346790968362,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+La liga,2021,4,4.3275180682532035,4.579570468774695,20,-0.25205240052149147,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+La liga,2022,5,5.249153872363115,6.769427022348486,20,-1.5202731499853712,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+La liga,2023,5,4.635222313010447,4.537972936926616,20,0.09724937608383044,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+RFPL,2014,1,4.614213434405172,7.535448390937359,16,-2.921234956532187,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+RFPL,2015,1,4.309290700527264,4.8735159382967455,16,-0.5642252377694819,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+RFPL,2016,2,3.9651773037467897,4.907665549318423,16,-0.9424882455716337,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+RFPL,2017,2,5.328867313677156,4.497485164320581,16,0.8313821493565747,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+RFPL,2018,3,4.859473699547145,4.803768651679223,16,0.05570504786792174,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+RFPL,2019,3,3.304522972594076,5.134645192088449,16,-1.8301222194943731,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+RFPL,2020,4,6.296336200057388,7.336323806416253,16,-1.0399876063588653,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+RFPL,2021,4,3.4585990793886667,4.706397469760141,16,-1.2477983903714742,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+RFPL,2022,5,4.283301166048091,5.995534604288955,16,-1.7122334382408644,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+RFPL,2023,5,4.749790658252068,5.451130488263996,16,-0.7013398300119285,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Serie A,2014,1,3.923284757497077,5.276884211681577,20,-1.3535994541845002,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Serie A,2015,1,4.5855796569907765,5.4637771126696135,20,-0.878197455678837,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Serie A,2016,2,4.810042888521933,5.7915950261954965,20,-0.9815521376735639,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Serie A,2017,2,4.509460229788694,5.563040334743205,20,-1.053580104954511,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Serie A,2018,3,5.067077974096558,6.498887515047592,20,-1.4318095409510336,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Serie A,2019,3,4.715632864178326,5.190300732899463,20,-0.474667868721137,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Serie A,2020,4,6.2563609336361585,6.527942471935934,20,-0.2715815382997757,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Serie A,2021,4,4.29526262148655,5.801263827817637,20,-1.5060012063310868,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Serie A,2022,5,5.060337602053117,6.601907909968618,20,-1.5415703079155012,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Serie A,2023,5,5.4489777524578376,5.545935098464229,20,-0.09695734600639128,points_vs_fixed,04,mae,50,tuned_xg_draw,fixed_xg_draw
+Bundesliga,2014,1,1.6111111111111112,2.2777777777777777,18,-0.6666666666666665,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Bundesliga,2015,1,1.3888888888888888,1.1666666666666667,18,0.2222222222222221,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Bundesliga,2016,2,2.3333333333333335,2.2222222222222223,18,0.11111111111111116,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Bundesliga,2017,2,2.2777777777777777,1.9444444444444444,18,0.33333333333333326,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Bundesliga,2018,3,1.7777777777777777,1.3888888888888888,18,0.38888888888888884,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Bundesliga,2019,3,1.6111111111111112,1.8888888888888888,18,-0.2777777777777777,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Bundesliga,2020,4,1.3333333333333333,1.2777777777777777,18,0.05555555555555558,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Bundesliga,2021,4,1.6666666666666667,1.8888888888888888,18,-0.2222222222222221,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Bundesliga,2022,5,1.5,1.2222222222222223,18,0.2777777777777777,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Bundesliga,2023,5,1.7222222222222223,1.2222222222222223,18,0.5,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+EPL,2014,1,2.4,2.6,20,-0.20000000000000018,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+EPL,2015,1,2.45,2.4,20,0.050000000000000266,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+EPL,2016,2,1.35,2.1,20,-0.75,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+EPL,2017,2,2.35,2.5,20,-0.1499999999999999,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+EPL,2018,3,1.5,1.55,20,-0.050000000000000044,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+EPL,2019,3,1.3,1.85,20,-0.55,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+EPL,2020,4,1.75,2.0,20,-0.25,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+EPL,2021,4,1.45,1.1,20,0.34999999999999987,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+EPL,2022,5,2.0,2.15,20,-0.1499999999999999,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+EPL,2023,5,1.35,1.55,20,-0.19999999999999996,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+La liga,2014,1,2.45,2.25,20,0.20000000000000018,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+La liga,2015,1,2.4,2.35,20,0.04999999999999982,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+La liga,2016,2,1.35,1.55,20,-0.19999999999999996,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+La liga,2017,2,1.85,1.35,20,0.5,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+La liga,2018,3,2.3,2.75,20,-0.4500000000000002,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+La liga,2019,3,1.1,1.5,20,-0.3999999999999999,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+La liga,2020,4,2.05,2.0,20,0.04999999999999982,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+La liga,2021,4,1.6,2.3,20,-0.6999999999999997,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+La liga,2022,5,1.7,1.75,20,-0.050000000000000044,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+La liga,2023,5,1.6,1.95,20,-0.34999999999999987,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+RFPL,2014,1,1.0,1.1875,16,-0.1875,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+RFPL,2015,1,1.9375,1.375,16,0.5625,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+RFPL,2016,2,1.0,1.125,16,-0.125,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+RFPL,2017,2,2.0625,1.6875,16,0.375,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+RFPL,2018,3,1.625,1.4375,16,0.1875,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+RFPL,2019,3,2.0,2.5,16,-0.5,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+RFPL,2020,4,2.75,2.5625,16,0.1875,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+RFPL,2021,4,1.625,1.8125,16,-0.1875,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+RFPL,2022,5,0.9375,1.1875,16,-0.25,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+RFPL,2023,5,2.1875,2.0,16,0.1875,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Serie A,2014,1,1.75,1.5,20,0.25,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Serie A,2015,1,1.5,1.5,20,0.0,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Serie A,2016,2,1.2,1.4,20,-0.19999999999999996,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Serie A,2017,2,1.5,1.75,20,-0.25,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Serie A,2018,3,2.4,2.2,20,0.19999999999999973,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Serie A,2019,3,1.4,2.4,20,-1.0,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Serie A,2020,4,1.65,1.5,20,0.1499999999999999,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Serie A,2021,4,1.7,1.9,20,-0.19999999999999996,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Serie A,2022,5,1.75,1.95,20,-0.19999999999999996,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Serie A,2023,5,1.75,1.6,20,0.1499999999999999,rank_vs_ppg,05,rank_mae,50,tuned_xg_draw,ppg
+Bundesliga,2014,1,0.21773524079775447,0.2023955407452555,18,0.015339700052498961,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Bundesliga,2015,1,0.2318424270769525,0.2204690165994785,18,0.011373410477473977,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Bundesliga,2016,2,0.2809371801524486,0.30773860676343184,18,-0.026801426610983226,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Bundesliga,2017,2,0.2250666125061921,0.23499517803956016,18,-0.009928565533368072,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Bundesliga,2018,3,0.34389570175372147,0.3281745876372907,18,0.01572111411643079,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Bundesliga,2019,3,0.3033717549015557,0.29468940209458805,18,0.008682352806967664,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Bundesliga,2020,4,0.282165719574576,0.30660002559589955,18,-0.02443430602132357,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Bundesliga,2021,4,0.25904663088604934,0.28150339519616047,18,-0.02245676431011112,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Bundesliga,2022,5,0.3406614900890887,0.34284392223679766,18,-0.002182432147708968,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Bundesliga,2023,5,0.25770436033561694,0.24725065604454807,18,0.010453704291068872,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+EPL,2014,1,0.2593784031012147,0.2692382415806419,20,-0.00985983847942723,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+EPL,2015,1,0.265153549152975,0.29249102969011476,20,-0.027337480537139747,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+EPL,2016,2,0.25372856406973626,0.2816460517421389,20,-0.027917487672402652,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+EPL,2017,2,0.28760220832863304,0.3032231728623721,20,-0.015620964533739068,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+EPL,2018,3,0.2840735640704111,0.28759168131114976,20,-0.0035181172407386385,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+EPL,2019,3,0.24827899189556896,0.2492118475073061,20,-0.0009328556117371434,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+EPL,2020,4,0.27434270222306417,0.2800953239374654,20,-0.005752621714401218,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+EPL,2021,4,0.3361166390935398,0.34211478872560935,20,-0.0059981496320695715,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+EPL,2022,5,0.2936913511945026,0.29047823331610045,20,0.003213117878402172,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+EPL,2023,5,0.2715042008700279,0.2719464584767637,20,-0.0004422576067357742,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+La liga,2014,1,0.28142469752645904,0.285853900341435,20,-0.004429202814975941,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+La liga,2015,1,0.2761341071002573,0.2826042953964027,20,-0.006470188296145374,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+La liga,2016,2,0.22053659961487998,0.21862948235530047,20,0.0019071172595795105,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+La liga,2017,2,0.2854323969643082,0.2909065212616194,20,-0.0054741242973112,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+La liga,2018,3,0.22795731833575972,0.22380801546062862,20,0.0041493028751311,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+La liga,2019,3,0.21259942875353938,0.22082512352896105,20,-0.008225694775421677,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+La liga,2020,4,0.3318857268657612,0.3307022734791562,20,0.0011834533866049712,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+La liga,2021,4,0.25493518677691784,0.2699235933780949,20,-0.014988406601177062,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+La liga,2022,5,0.25360608507505145,0.3312215235986483,20,-0.07761543852359687,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+La liga,2023,5,0.2462858987759297,0.2327841683548498,20,0.01350173042107991,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+RFPL,2014,1,0.29398736256184765,0.3201420832727021,16,-0.02615472071085445,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+RFPL,2015,1,0.2934754188302653,0.30004452866044273,16,-0.006569109830177444,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+RFPL,2016,2,0.2782586676919761,0.2638247042026032,16,0.014433963489372925,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+RFPL,2017,2,0.3250239518531909,0.3230903884453644,16,0.0019335634078264663,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+RFPL,2018,3,0.28561655821341386,0.30544647008017284,16,-0.019829911866758976,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+RFPL,2019,3,0.156986549640866,0.14591283759453447,16,0.011073712046331535,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+RFPL,2020,4,0.2851359280413183,0.2814670959155116,16,0.003668832125806709,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+RFPL,2021,4,0.2505553426344149,0.2595756915023705,16,-0.009020348867955552,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+RFPL,2022,5,0.3022028826943764,0.289390828957987,16,0.012812053736389384,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+RFPL,2023,5,0.3349050033988446,0.33102392392093805,16,0.003881079477906557,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Serie A,2014,1,0.2446327821887116,0.25124437544024375,20,-0.006611593251532155,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Serie A,2015,1,0.24004962906830993,0.23553553091737872,20,0.004514098150931206,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Serie A,2016,2,0.2642464867068567,0.2716866087213499,20,-0.007440122014493233,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Serie A,2017,2,0.2055113928071703,0.21436784426781202,20,-0.008856451460641734,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Serie A,2018,3,0.236895211053539,0.2218556540656742,20,0.0150395569878648,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Serie A,2019,3,0.24502865064652507,0.24823563955330985,20,-0.00320698890678478,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Serie A,2020,4,0.2628461730663027,0.26652397259189486,20,-0.0036777995255921625,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Serie A,2021,4,0.21635924742761742,0.20984812895619182,20,0.006511118471425603,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Serie A,2022,5,0.2764990826663969,0.2837643524538738,20,-0.007265269787476936,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Serie A,2023,5,0.2872615509730264,0.29332741467625134,20,-0.006065863703224927,phase_25_vs_half,06,remaining_ppg_mae,25,phase_xg_draw,half_xg_draw
+Bundesliga,2014,1,0.2372480505144419,0.23740097403688987,18,-0.00015292352244797303,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Bundesliga,2015,1,0.38255103694370884,0.39124419004028665,18,-0.00869315309657781,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Bundesliga,2016,2,0.2467087552885826,0.2588267559510313,18,-0.01211800066244867,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Bundesliga,2017,2,0.42552088345042305,0.4310074640674396,18,-0.005486580617016568,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Bundesliga,2018,3,0.31613488292377984,0.3082814766082489,18,0.007853406315530942,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Bundesliga,2019,3,0.3809103770920635,0.3834880776101868,18,-0.0025777005181232826,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Bundesliga,2020,4,0.3555379537550166,0.3686404662000688,18,-0.013102512445052172,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Bundesliga,2021,4,0.39102420196817717,0.39741866767613354,18,-0.006394465707956376,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Bundesliga,2022,5,0.3051242130465067,0.296330519375885,18,0.008793693670621716,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Bundesliga,2023,5,0.3962416091857167,0.3860443130122857,18,0.010197296173431014,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+EPL,2014,1,0.3773805436208695,0.3773805436208695,20,0.0,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+EPL,2015,1,0.4165487762880481,0.4165487762880481,20,0.0,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+EPL,2016,2,0.39927471386432306,0.3911051254369847,20,0.008169588427338337,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+EPL,2017,2,0.3565339377415927,0.3558878130664441,20,0.0006461246751485739,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+EPL,2018,3,0.398503652458089,0.3864968484299006,20,0.012006804028188378,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+EPL,2019,3,0.36348191113424433,0.3656515269566777,20,-0.0021696158224333573,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+EPL,2020,4,0.37564756275432853,0.3674683980971981,20,0.008179164657130422,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+EPL,2021,4,0.4261374772767745,0.4287400979159319,20,-0.0026026206391573936,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+EPL,2022,5,0.502929317195985,0.49041958732269136,20,0.012509729873293629,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+EPL,2023,5,0.3925400659564767,0.4117763507158506,20,-0.01923628475937389,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+La liga,2014,1,0.3692518463077028,0.36494903599290424,20,0.004302810314798566,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+La liga,2015,1,0.3584906687631938,0.36572473897518226,20,-0.007234070211988464,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+La liga,2016,2,0.3992372266504913,0.39224772257446294,20,0.00698950407602833,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+La liga,2017,2,0.35478162628622306,0.3589506794810712,20,-0.004169053194848116,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+La liga,2018,3,0.31135412408382074,0.3105914737242828,20,0.0007626503595379308,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+La liga,2019,3,0.4054964737008218,0.3871493431846071,20,0.018347130516214727,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+La liga,2020,4,0.3355781865929314,0.33228048522147646,20,0.003297701371454964,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+La liga,2021,4,0.2481915990898079,0.23930049591660518,20,0.008891103173202713,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+La liga,2022,5,0.31959571149174215,0.3430720794121157,20,-0.023476367920373553,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+La liga,2023,5,0.36009948162364014,0.3434780079796022,20,0.016621473644037932,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+RFPL,2014,1,0.5554224117371083,0.513254178901371,16,0.04216823283573723,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+RFPL,2015,1,0.4831519253327586,0.5099491677565304,16,-0.02679724242377185,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+RFPL,2016,2,0.48779905448847655,0.5173550886539868,16,-0.02955603416551028,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+RFPL,2017,2,0.3376124981283,0.3328246634046743,16,0.004787834723625706,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+RFPL,2018,3,0.44195865428250075,0.4608994617724536,16,-0.01894080748995286,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+RFPL,2019,3,0.3245656739193247,0.3244351710070562,16,0.0001305029122685153,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+RFPL,2020,4,0.37817584394944015,0.405562934157787,16,-0.027387090208346843,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+RFPL,2021,4,0.38847129330166874,0.3784848436009565,16,0.009986449700712219,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+RFPL,2022,5,0.4559835543028589,0.45008091018727137,16,0.005902644115587552,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+RFPL,2023,5,0.5226488537744776,0.530560100608297,16,-0.007911246833819385,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Serie A,2014,1,0.276820508549322,0.2902852006865637,20,-0.013464692137241718,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Serie A,2015,1,0.3056412494313776,0.31150876138054046,20,-0.005867511949162851,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Serie A,2016,2,0.4550933348270158,0.4598913983761572,20,-0.004798063549141418,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Serie A,2017,2,0.30761741226429223,0.31604681722536004,20,-0.00842940496106781,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Serie A,2018,3,0.40538518997493045,0.3982088727623463,20,0.00717631721258416,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Serie A,2019,3,0.42176035329765116,0.4093238188972605,20,0.012436534400390664,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Serie A,2020,4,0.4547615682714877,0.43792559867666636,20,0.016835969594821365,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Serie A,2021,4,0.31415837785724887,0.28911893790544474,20,0.025039439951804132,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Serie A,2022,5,0.35153469231780293,0.35578381789579916,20,-0.004249125577996227,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
+Serie A,2023,5,0.3227755624321821,0.34343342098602964,20,-0.020657858553847552,phase_75_vs_half,06,remaining_ppg_mae,75,phase_xg_draw,half_xg_draw
