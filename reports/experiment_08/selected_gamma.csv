@@ -1,0 +1,1121 @@
+league,cv,grid,fold,kind,phase,gamma,train_mae,lower_boundary,upper_boundary
+EPL,5,standard,1,goals_original,25,0.7,8.586012974204687,False,False
+EPL,5,standard,1,goals_original,50,1.0,5.441647690244699,False,False
+EPL,5,standard,1,goals_original,75,1.0,3.7915736227108594,False,False
+EPL,5,standard,1,goals_original,100,1.3,4.595496093811823,False,False
+EPL,5,standard,1,xg_original,25,0.9,8.177116237270422,False,False
+EPL,5,standard,1,xg_original,50,1.3,4.938875372433792,False,False
+EPL,5,standard,1,xg_original,75,1.3,3.6428063917626963,False,False
+EPL,5,standard,1,xg_original,100,1.4,6.955965160237997,False,False
+EPL,5,standard,1,goals_draw,25,0.9,8.303293292826945,False,False
+EPL,5,standard,1,goals_draw,50,1.0,5.161973103840699,False,False
+EPL,5,standard,1,goals_draw,75,1.1,3.7917868624785065,False,False
+EPL,5,standard,1,goals_draw,100,1.3,3.7837269910174003,False,False
+EPL,5,standard,1,xg_draw,25,1.1,7.847824107147457,False,False
+EPL,5,standard,1,xg_draw,50,1.4,4.633514143050261,False,False
+EPL,5,standard,1,xg_draw,75,1.4,3.5919432272226297,False,False
+EPL,5,standard,1,xg_draw,100,1.5,6.3558994591547755,False,False
+EPL,5,standard,2,goals_original,25,0.7,8.492772844435454,False,False
+EPL,5,standard,2,goals_original,50,0.9,5.737347475479337,False,False
+EPL,5,standard,2,goals_original,75,1.0,3.8919145071754215,False,False
+EPL,5,standard,2,goals_original,100,1.3,4.894632313602713,False,False
+EPL,5,standard,2,xg_original,25,1.0,8.03710506544736,False,False
+EPL,5,standard,2,xg_original,50,1.3,5.132002038713975,False,False
+EPL,5,standard,2,xg_original,75,1.2,3.680441652015176,False,False
+EPL,5,standard,2,xg_original,100,1.4,6.8958827196399195,False,False
+EPL,5,standard,2,goals_draw,25,0.7,8.274403708776443,False,False
+EPL,5,standard,2,goals_draw,50,0.9,5.493128331259646,False,False
+EPL,5,standard,2,goals_draw,75,0.9,3.8695250405415953,False,False
+EPL,5,standard,2,goals_draw,100,1.3,3.943940963764304,False,False
+EPL,5,standard,2,xg_draw,25,1.1,7.790091893542443,False,False
+EPL,5,standard,2,xg_draw,50,1.4,4.953029590192242,False,False
+EPL,5,standard,2,xg_draw,75,1.3,3.64653816258146,False,False
+EPL,5,standard,2,xg_draw,100,1.5,6.075759533525527,False,False
+EPL,5,standard,3,goals_original,25,0.7,8.558870514754986,False,False
+EPL,5,standard,3,goals_original,50,1.0,5.522731085573422,False,False
+EPL,5,standard,3,goals_original,75,1.0,3.8592152645200715,False,False
+EPL,5,standard,3,goals_original,100,1.3,4.8457939715716405,False,False
+EPL,5,standard,3,xg_original,25,1.0,8.051201630060806,False,False
+EPL,5,standard,3,xg_original,50,1.1,5.3234398981639,False,False
+EPL,5,standard,3,xg_original,75,1.2,3.7098866110466924,False,False
+EPL,5,standard,3,xg_original,100,1.4,6.845073605618374,False,False
+EPL,5,standard,3,goals_draw,25,0.9,8.147643403003908,False,False
+EPL,5,standard,3,goals_draw,50,1.0,5.247260464382544,False,False
+EPL,5,standard,3,goals_draw,75,1.1,3.8060007270943963,False,False
+EPL,5,standard,3,goals_draw,100,1.4,3.8081616771591804,False,False
+EPL,5,standard,3,xg_draw,25,1.0,7.8082246375588555,False,False
+EPL,5,standard,3,xg_draw,50,1.3,5.058504210654027,False,False
+EPL,5,standard,3,xg_draw,75,1.5,3.635121814766419,False,False
+EPL,5,standard,3,xg_draw,100,1.5,6.108263658053849,False,False
+EPL,5,standard,4,goals_original,25,0.7,8.214590621611956,False,False
+EPL,5,standard,4,goals_original,50,0.9,5.787979296821004,False,False
+EPL,5,standard,4,goals_original,75,1.1,3.741263561185943,False,False
+EPL,5,standard,4,goals_original,100,1.3,4.761128814379714,False,False
+EPL,5,standard,4,xg_original,25,1.0,7.687330713165652,False,False
+EPL,5,standard,4,xg_original,50,1.2,5.307561471941669,False,False
+EPL,5,standard,4,xg_original,75,1.2,3.65362317561163,False,False
+EPL,5,standard,4,xg_original,100,1.4,7.127026292798201,False,False
+EPL,5,standard,4,goals_draw,25,0.8,8.034214366735197,False,False
+EPL,5,standard,4,goals_draw,50,1.0,5.491493765013905,False,False
+EPL,5,standard,4,goals_draw,75,1.1,3.76060748716747,False,False
+EPL,5,standard,4,goals_draw,100,1.3,3.7635456996599372,False,False
+EPL,5,standard,4,xg_draw,25,1.0,7.533650658828995,False,False
+EPL,5,standard,4,xg_draw,50,1.3,5.047699691551423,False,False
+EPL,5,standard,4,xg_draw,75,1.5,3.5895303077373675,False,False
+EPL,5,standard,4,xg_draw,100,1.5,6.286329981755631,False,False
+EPL,5,standard,5,goals_original,25,0.7,8.468007662819335,False,False
+EPL,5,standard,5,goals_original,50,0.9,5.443493670999841,False,False
+EPL,5,standard,5,goals_original,75,1.0,3.641412139759004,False,False
+EPL,5,standard,5,goals_original,100,1.3,4.631513846865668,False,False
+EPL,5,standard,5,xg_original,25,0.9,8.033201541627678,False,False
+EPL,5,standard,5,xg_original,50,1.2,5.051990641547453,False,False
+EPL,5,standard,5,xg_original,75,1.2,3.4990169184028597,False,False
+EPL,5,standard,5,xg_original,100,1.4,6.698647823872217,False,False
+EPL,5,standard,5,goals_draw,25,0.7,8.103188173326572,False,False
+EPL,5,standard,5,goals_draw,50,1.0,5.17744080628332,False,False
+EPL,5,standard,5,goals_draw,75,1.1,3.661522333198344,False,False
+EPL,5,standard,5,goals_draw,100,1.3,3.487723649650055,False,False
+EPL,5,standard,5,xg_draw,25,1.0,7.692373978711926,False,False
+EPL,5,standard,5,xg_draw,50,1.2,4.83116925040245,False,False
+EPL,5,standard,5,xg_draw,75,1.4,3.481395025877327,False,False
+EPL,5,standard,5,xg_draw,100,1.5,5.8505595024657575,False,False
+EPL,5,wide,1,goals_original,25,0.7,8.586012974204687,False,False
+EPL,5,wide,1,goals_original,50,1.0,5.441647690244699,False,False
+EPL,5,wide,1,goals_original,75,1.0,3.7915736227108594,False,False
+EPL,5,wide,1,goals_original,100,1.3,4.595496093811823,False,False
+EPL,5,wide,1,xg_original,25,0.9,8.177116237270422,False,False
+EPL,5,wide,1,xg_original,50,1.3,4.938875372433792,False,False
+EPL,5,wide,1,xg_original,75,1.3,3.6428063917626963,False,False
+EPL,5,wide,1,xg_original,100,1.4,6.955965160237997,False,False
+EPL,5,wide,1,goals_draw,25,0.9,8.303293292826945,False,False
+EPL,5,wide,1,goals_draw,50,1.0,5.161973103840699,False,False
+EPL,5,wide,1,goals_draw,75,1.1,3.7917868624785065,False,False
+EPL,5,wide,1,goals_draw,100,1.3,3.7837269910174003,False,False
+EPL,5,wide,1,xg_draw,25,1.1,7.847824107147457,False,False
+EPL,5,wide,1,xg_draw,50,1.4,4.633514143050261,False,False
+EPL,5,wide,1,xg_draw,75,1.4,3.5919432272226297,False,False
+EPL,5,wide,1,xg_draw,100,1.5,6.3558994591547755,False,False
+EPL,5,wide,2,goals_original,25,0.7,8.492772844435454,False,False
+EPL,5,wide,2,goals_original,50,0.9,5.737347475479337,False,False
+EPL,5,wide,2,goals_original,75,1.0,3.8919145071754215,False,False
+EPL,5,wide,2,goals_original,100,1.3,4.894632313602713,False,False
+EPL,5,wide,2,xg_original,25,1.0,8.03710506544736,False,False
+EPL,5,wide,2,xg_original,50,1.3,5.132002038713975,False,False
+EPL,5,wide,2,xg_original,75,1.2,3.680441652015176,False,False
+EPL,5,wide,2,xg_original,100,1.4,6.8958827196399195,False,False
+EPL,5,wide,2,goals_draw,25,0.7,8.274403708776443,False,False
+EPL,5,wide,2,goals_draw,50,0.9,5.493128331259646,False,False
+EPL,5,wide,2,goals_draw,75,0.9,3.8695250405415953,False,False
+EPL,5,wide,2,goals_draw,100,1.3,3.943940963764304,False,False
+EPL,5,wide,2,xg_draw,25,1.1,7.790091893542443,False,False
+EPL,5,wide,2,xg_draw,50,1.4,4.953029590192242,False,False
+EPL,5,wide,2,xg_draw,75,1.3,3.64653816258146,False,False
+EPL,5,wide,2,xg_draw,100,1.5,6.075759533525527,False,False
+EPL,5,wide,3,goals_original,25,0.7,8.558870514754986,False,False
+EPL,5,wide,3,goals_original,50,1.0,5.522731085573422,False,False
+EPL,5,wide,3,goals_original,75,1.0,3.8592152645200715,False,False
+EPL,5,wide,3,goals_original,100,1.3,4.8457939715716405,False,False
+EPL,5,wide,3,xg_original,25,1.0,8.051201630060806,False,False
+EPL,5,wide,3,xg_original,50,1.1,5.3234398981639,False,False
+EPL,5,wide,3,xg_original,75,1.2,3.7098866110466924,False,False
+EPL,5,wide,3,xg_original,100,1.4,6.845073605618374,False,False
+EPL,5,wide,3,goals_draw,25,0.9,8.147643403003908,False,False
+EPL,5,wide,3,goals_draw,50,1.0,5.247260464382544,False,False
+EPL,5,wide,3,goals_draw,75,1.1,3.8060007270943963,False,False
+EPL,5,wide,3,goals_draw,100,1.4,3.8081616771591804,False,False
+EPL,5,wide,3,xg_draw,25,1.0,7.8082246375588555,False,False
+EPL,5,wide,3,xg_draw,50,1.3,5.058504210654027,False,False
+EPL,5,wide,3,xg_draw,75,1.5,3.635121814766419,False,False
+EPL,5,wide,3,xg_draw,100,1.5,6.108263658053849,False,False
+EPL,5,wide,4,goals_original,25,0.7,8.214590621611956,False,False
+EPL,5,wide,4,goals_original,50,0.9,5.787979296821004,False,False
+EPL,5,wide,4,goals_original,75,1.1,3.741263561185943,False,False
+EPL,5,wide,4,goals_original,100,1.3,4.761128814379714,False,False
+EPL,5,wide,4,xg_original,25,1.0,7.687330713165652,False,False
+EPL,5,wide,4,xg_original,50,1.2,5.307561471941669,False,False
+EPL,5,wide,4,xg_original,75,1.2,3.65362317561163,False,False
+EPL,5,wide,4,xg_original,100,1.4,7.127026292798201,False,False
+EPL,5,wide,4,goals_draw,25,0.8,8.034214366735197,False,False
+EPL,5,wide,4,goals_draw,50,1.0,5.491493765013905,False,False
+EPL,5,wide,4,goals_draw,75,1.1,3.76060748716747,False,False
+EPL,5,wide,4,goals_draw,100,1.3,3.7635456996599372,False,False
+EPL,5,wide,4,xg_draw,25,1.0,7.533650658828995,False,False
+EPL,5,wide,4,xg_draw,50,1.3,5.047699691551423,False,False
+EPL,5,wide,4,xg_draw,75,1.5,3.5895303077373675,False,False
+EPL,5,wide,4,xg_draw,100,1.5,6.286329981755631,False,False
+EPL,5,wide,5,goals_original,25,0.7,8.468007662819335,False,False
+EPL,5,wide,5,goals_original,50,0.9,5.443493670999841,False,False
+EPL,5,wide,5,goals_original,75,1.0,3.641412139759004,False,False
+EPL,5,wide,5,goals_original,100,1.3,4.631513846865668,False,False
+EPL,5,wide,5,xg_original,25,0.9,8.033201541627678,False,False
+EPL,5,wide,5,xg_original,50,1.2,5.051990641547453,False,False
+EPL,5,wide,5,xg_original,75,1.2,3.4990169184028597,False,False
+EPL,5,wide,5,xg_original,100,1.4,6.698647823872217,False,False
+EPL,5,wide,5,goals_draw,25,0.7,8.103188173326572,False,False
+EPL,5,wide,5,goals_draw,50,1.0,5.17744080628332,False,False
+EPL,5,wide,5,goals_draw,75,1.1,3.661522333198344,False,False
+EPL,5,wide,5,goals_draw,100,1.3,3.487723649650055,False,False
+EPL,5,wide,5,xg_draw,25,1.0,7.692373978711926,False,False
+EPL,5,wide,5,xg_draw,50,1.2,4.83116925040245,False,False
+EPL,5,wide,5,xg_draw,75,1.4,3.481395025877327,False,False
+EPL,5,wide,5,xg_draw,100,1.5,5.8505595024657575,False,False
+EPL,2,standard,1,goals_original,25,0.7,8.946698208180882,False,False
+EPL,2,standard,1,goals_original,50,1.0,5.5207321000347624,False,False
+EPL,2,standard,1,goals_original,75,1.0,4.03012515614217,False,False
+EPL,2,standard,1,goals_original,100,1.2,4.972142999228912,False,False
+EPL,2,standard,1,xg_original,25,1.0,8.371836495670397,False,False
+EPL,2,standard,1,xg_original,50,1.3,4.761055401633433,False,False
+EPL,2,standard,1,xg_original,75,1.3,3.740443926555974,False,False
+EPL,2,standard,1,xg_original,100,1.3,7.174178691227602,False,False
+EPL,2,standard,1,goals_draw,25,0.9,8.697059133623283,False,False
+EPL,2,standard,1,goals_draw,50,1.1,5.334641930859014,False,False
+EPL,2,standard,1,goals_draw,75,1.0,3.977964891075719,False,False
+EPL,2,standard,1,goals_draw,100,1.3,4.291452278264505,False,False
+EPL,2,standard,1,xg_draw,25,1.1,7.93374412061451,False,False
+EPL,2,standard,1,xg_draw,50,1.5,4.502569878105055,False,False
+EPL,2,standard,1,xg_draw,75,1.4,3.699087724981563,False,False
+EPL,2,standard,1,xg_draw,100,1.5,6.515238823708306,False,False
+EPL,2,standard,2,goals_original,25,0.7,7.981403638949696,False,False
+EPL,2,standard,2,goals_original,50,0.8,5.591538352926689,False,False
+EPL,2,standard,2,goals_original,75,1.0,3.5428364019649106,False,False
+EPL,2,standard,2,goals_original,100,1.3,4.455385430348713,False,False
+EPL,2,standard,2,xg_original,25,0.9,7.618658962041998,False,False
+EPL,2,standard,2,xg_original,50,1.1,5.506016315762648,False,False
+EPL,2,standard,2,xg_original,75,1.2,3.5332682317633832,False,False
+EPL,2,standard,2,xg_original,100,1.5,6.607043248254557,False,False
+EPL,2,standard,2,goals_draw,25,0.8,7.662711709814715,False,False
+EPL,2,standard,2,goals_draw,50,1.0,5.290772688484338,False,False
+EPL,2,standard,2,goals_draw,75,1.2,3.5782855814838617,False,False
+EPL,2,standard,2,goals_draw,100,1.3,3.2359248829593046,False,False
+EPL,2,standard,2,xg_draw,25,1.0,7.502349382858421,False,False
+EPL,2,standard,2,xg_draw,50,1.2,5.254629673137177,False,False
+EPL,2,standard,2,xg_draw,75,1.5,3.478547865647383,False,False
+EPL,2,standard,2,xg_draw,100,1.4,5.708824198011367,False,False
+EPL,2,wide,1,goals_original,25,0.7,8.946698208180882,False,False
+EPL,2,wide,1,goals_original,50,1.0,5.5207321000347624,False,False
+EPL,2,wide,1,goals_original,75,1.0,4.03012515614217,False,False
+EPL,2,wide,1,goals_original,100,1.2,4.972142999228912,False,False
+EPL,2,wide,1,xg_original,25,1.0,8.371836495670397,False,False
+EPL,2,wide,1,xg_original,50,1.3,4.761055401633433,False,False
+EPL,2,wide,1,xg_original,75,1.3,3.740443926555974,False,False
+EPL,2,wide,1,xg_original,100,1.3,7.174178691227602,False,False
+EPL,2,wide,1,goals_draw,25,0.9,8.697059133623283,False,False
+EPL,2,wide,1,goals_draw,50,1.1,5.334641930859014,False,False
+EPL,2,wide,1,goals_draw,75,1.0,3.977964891075719,False,False
+EPL,2,wide,1,goals_draw,100,1.3,4.291452278264505,False,False
+EPL,2,wide,1,xg_draw,25,1.1,7.93374412061451,False,False
+EPL,2,wide,1,xg_draw,50,1.5,4.502569878105055,False,False
+EPL,2,wide,1,xg_draw,75,1.4,3.699087724981563,False,False
+EPL,2,wide,1,xg_draw,100,1.5,6.515238823708306,False,False
+EPL,2,wide,2,goals_original,25,0.7,7.981403638949696,False,False
+EPL,2,wide,2,goals_original,50,0.8,5.591538352926689,False,False
+EPL,2,wide,2,goals_original,75,1.0,3.5428364019649106,False,False
+EPL,2,wide,2,goals_original,100,1.3,4.455385430348713,False,False
+EPL,2,wide,2,xg_original,25,0.9,7.618658962041998,False,False
+EPL,2,wide,2,xg_original,50,1.1,5.506016315762648,False,False
+EPL,2,wide,2,xg_original,75,1.2,3.5332682317633832,False,False
+EPL,2,wide,2,xg_original,100,1.5,6.607043248254557,False,False
+EPL,2,wide,2,goals_draw,25,0.8,7.662711709814715,False,False
+EPL,2,wide,2,goals_draw,50,1.0,5.290772688484338,False,False
+EPL,2,wide,2,goals_draw,75,1.2,3.5782855814838617,False,False
+EPL,2,wide,2,goals_draw,100,1.3,3.2359248829593046,False,False
+EPL,2,wide,2,xg_draw,25,1.0,7.502349382858421,False,False
+EPL,2,wide,2,xg_draw,50,1.2,5.254629673137177,False,False
+EPL,2,wide,2,xg_draw,75,1.5,3.478547865647383,False,False
+EPL,2,wide,2,xg_draw,100,1.4,5.708824198011367,False,False
+La liga,5,standard,1,goals_original,25,0.8,8.174485385379652,False,False
+La liga,5,standard,1,goals_original,50,0.9,5.274556050979861,False,False
+La liga,5,standard,1,goals_original,75,0.9,3.136140208445153,False,False
+La liga,5,standard,1,goals_original,100,1.3,5.244251031596951,False,False
+La liga,5,standard,1,xg_original,25,1.0,7.793876955578666,False,False
+La liga,5,standard,1,xg_original,50,1.4,4.955158807654089,False,False
+La liga,5,standard,1,xg_original,75,1.1,3.02698951195107,False,False
+La liga,5,standard,1,xg_original,100,1.5,6.982340911188882,False,False
+La liga,5,standard,1,goals_draw,25,0.7,7.415252438272111,False,False
+La liga,5,standard,1,goals_draw,50,1.0,4.946998002811387,False,False
+La liga,5,standard,1,goals_draw,75,1.0,3.0783171930988678,False,False
+La liga,5,standard,1,goals_draw,100,1.4,3.7766829168532907,False,False
+La liga,5,standard,1,xg_draw,25,1.0,7.1110170262711945,False,False
+La liga,5,standard,1,xg_draw,50,1.3,4.668318352905308,False,False
+La liga,5,standard,1,xg_draw,75,1.2,3.03181208546805,False,False
+La liga,5,standard,1,xg_draw,100,1.6,6.192270245555995,False,False
+La liga,5,standard,2,goals_original,25,0.7,8.114029026096524,False,False
+La liga,5,standard,2,goals_original,50,0.8,5.4497362333355035,False,False
+La liga,5,standard,2,goals_original,75,0.9,3.0945041290446387,False,False
+La liga,5,standard,2,goals_original,100,1.2,5.324652409409747,False,False
+La liga,5,standard,2,xg_original,25,1.0,7.9377302381931045,False,False
+La liga,5,standard,2,xg_original,50,1.1,5.169345148101202,False,False
+La liga,5,standard,2,xg_original,75,1.1,2.9886805394828087,False,False
+La liga,5,standard,2,xg_original,100,1.5,6.908129542469379,False,False
+La liga,5,standard,2,goals_draw,25,0.7,7.58709443051183,False,False
+La liga,5,standard,2,goals_draw,50,0.8,5.422801285173371,False,False
+La liga,5,standard,2,goals_draw,75,0.9,3.0491829440415374,False,False
+La liga,5,standard,2,goals_draw,100,1.4,3.7417906942577845,False,False
+La liga,5,standard,2,xg_draw,25,1.0,7.291292710855664,False,False
+La liga,5,standard,2,xg_draw,50,1.2,4.97254946173666,False,False
+La liga,5,standard,2,xg_draw,75,1.1,3.0061692811148246,False,False
+La liga,5,standard,2,xg_draw,100,1.6,6.177905605498202,False,False
+La liga,5,standard,3,goals_original,25,0.8,8.163316634298129,False,False
+La liga,5,standard,3,goals_original,50,0.9,5.504829783968196,False,False
+La liga,5,standard,3,goals_original,75,1.0,3.138374797738134,False,False
+La liga,5,standard,3,goals_original,100,1.3,5.180155935061378,False,False
+La liga,5,standard,3,xg_original,25,1.0,8.019314189564092,False,False
+La liga,5,standard,3,xg_original,50,1.1,5.318384341541444,False,False
+La liga,5,standard,3,xg_original,75,1.1,3.0778263134827535,False,False
+La liga,5,standard,3,xg_original,100,1.6,6.725545818220039,False,False
+La liga,5,standard,3,goals_draw,25,0.8,7.573238823282165,False,False
+La liga,5,standard,3,goals_draw,50,0.9,5.41389468614644,False,False
+La liga,5,standard,3,goals_draw,75,0.9,3.079104873602552,False,False
+La liga,5,standard,3,goals_draw,100,1.4,3.857557664109778,False,False
+La liga,5,standard,3,xg_draw,25,1.0,7.5216788019796565,False,False
+La liga,5,standard,3,xg_draw,50,1.2,5.234330939929154,False,False
+La liga,5,standard,3,xg_draw,75,1.0,3.0509466201822844,False,False
+La liga,5,standard,3,xg_draw,100,1.6,6.14994276364664,False,False
+La liga,5,standard,4,goals_original,25,0.8,7.586082408199287,False,False
+La liga,5,standard,4,goals_original,50,0.9,5.067892980025876,False,False
+La liga,5,standard,4,goals_original,75,0.9,3.2516554164317584,False,False
+La liga,5,standard,4,goals_original,100,1.3,5.054644736314892,False,False
+La liga,5,standard,4,xg_original,25,1.0,7.59221424386998,False,False
+La liga,5,standard,4,xg_original,50,1.2,5.0606191244437415,False,False
+La liga,5,standard,4,xg_original,75,1.3,3.1658966631587036,False,False
+La liga,5,standard,4,xg_original,100,1.6,6.589415741906512,False,False
+La liga,5,standard,4,goals_draw,25,0.8,7.196463806926962,False,False
+La liga,5,standard,4,goals_draw,50,0.9,5.058995650698529,False,False
+La liga,5,standard,4,goals_draw,75,0.9,3.228856878412929,False,False
+La liga,5,standard,4,goals_draw,100,1.4,3.7349890598760283,False,False
+La liga,5,standard,4,xg_draw,25,1.0,7.009934621281497,False,False
+La liga,5,standard,4,xg_draw,50,1.3,4.942343610818854,False,False
+La liga,5,standard,4,xg_draw,75,1.4,3.2031390704378557,False,False
+La liga,5,standard,4,xg_draw,100,1.6,5.961380615085728,False,False
+La liga,5,standard,5,goals_original,25,0.8,8.215913478550236,False,False
+La liga,5,standard,5,goals_original,50,0.9,5.452206395522426,False,False
+La liga,5,standard,5,goals_original,75,0.9,3.1796746822578634,False,False
+La liga,5,standard,5,goals_original,100,1.2,5.136880893801431,False,False
+La liga,5,standard,5,xg_original,25,1.1,7.839740258738933,False,False
+La liga,5,standard,5,xg_original,50,1.3,5.122931513881025,False,False
+La liga,5,standard,5,xg_original,75,1.1,3.0835290537135647,False,False
+La liga,5,standard,5,xg_original,100,1.6,6.728032883291219,False,False
+La liga,5,standard,5,goals_draw,25,0.8,7.68629342770262,False,False
+La liga,5,standard,5,goals_draw,50,1.0,5.447976634965624,False,False
+La liga,5,standard,5,goals_draw,75,0.9,3.1402111960024532,False,False
+La liga,5,standard,5,goals_draw,100,1.4,3.7216113048600987,False,False
+La liga,5,standard,5,xg_draw,25,1.0,7.313319944806812,False,False
+La liga,5,standard,5,xg_draw,50,1.4,4.9974274684297155,False,False
+La liga,5,standard,5,xg_draw,75,1.2,3.083002746458476,False,False
+La liga,5,standard,5,xg_draw,100,1.6,5.935637901361559,False,False
+La liga,5,wide,1,goals_original,25,0.8,8.174485385379652,False,False
+La liga,5,wide,1,goals_original,50,0.9,5.274556050979861,False,False
+La liga,5,wide,1,goals_original,75,0.9,3.136140208445153,False,False
+La liga,5,wide,1,goals_original,100,1.3,5.244251031596951,False,False
+La liga,5,wide,1,xg_original,25,1.0,7.793876955578666,False,False
+La liga,5,wide,1,xg_original,50,1.4,4.955158807654089,False,False
+La liga,5,wide,1,xg_original,75,1.1,3.02698951195107,False,False
+La liga,5,wide,1,xg_original,100,1.5,6.982340911188882,False,False
+La liga,5,wide,1,goals_draw,25,0.7,7.415252438272111,False,False
+La liga,5,wide,1,goals_draw,50,1.0,4.946998002811387,False,False
+La liga,5,wide,1,goals_draw,75,1.0,3.0783171930988678,False,False
+La liga,5,wide,1,goals_draw,100,1.4,3.7766829168532907,False,False
+La liga,5,wide,1,xg_draw,25,1.0,7.1110170262711945,False,False
+La liga,5,wide,1,xg_draw,50,1.3,4.668318352905308,False,False
+La liga,5,wide,1,xg_draw,75,1.2,3.03181208546805,False,False
+La liga,5,wide,1,xg_draw,100,1.6,6.192270245555995,False,False
+La liga,5,wide,2,goals_original,25,0.7,8.114029026096524,False,False
+La liga,5,wide,2,goals_original,50,0.8,5.4497362333355035,False,False
+La liga,5,wide,2,goals_original,75,0.9,3.0945041290446387,False,False
+La liga,5,wide,2,goals_original,100,1.2,5.324652409409747,False,False
+La liga,5,wide,2,xg_original,25,1.0,7.9377302381931045,False,False
+La liga,5,wide,2,xg_original,50,1.1,5.169345148101202,False,False
+La liga,5,wide,2,xg_original,75,1.1,2.9886805394828087,False,False
+La liga,5,wide,2,xg_original,100,1.5,6.908129542469379,False,False
+La liga,5,wide,2,goals_draw,25,0.7,7.58709443051183,False,False
+La liga,5,wide,2,goals_draw,50,0.8,5.422801285173371,False,False
+La liga,5,wide,2,goals_draw,75,0.9,3.0491829440415374,False,False
+La liga,5,wide,2,goals_draw,100,1.4,3.7417906942577845,False,False
+La liga,5,wide,2,xg_draw,25,1.0,7.291292710855664,False,False
+La liga,5,wide,2,xg_draw,50,1.2,4.97254946173666,False,False
+La liga,5,wide,2,xg_draw,75,1.1,3.0061692811148246,False,False
+La liga,5,wide,2,xg_draw,100,1.6,6.177905605498202,False,False
+La liga,5,wide,3,goals_original,25,0.8,8.163316634298129,False,False
+La liga,5,wide,3,goals_original,50,0.9,5.504829783968196,False,False
+La liga,5,wide,3,goals_original,75,1.0,3.138374797738134,False,False
+La liga,5,wide,3,goals_original,100,1.3,5.180155935061378,False,False
+La liga,5,wide,3,xg_original,25,1.0,8.019314189564092,False,False
+La liga,5,wide,3,xg_original,50,1.1,5.318384341541444,False,False
+La liga,5,wide,3,xg_original,75,1.1,3.0778263134827535,False,False
+La liga,5,wide,3,xg_original,100,1.6,6.725545818220039,False,False
+La liga,5,wide,3,goals_draw,25,0.8,7.573238823282165,False,False
+La liga,5,wide,3,goals_draw,50,0.9,5.41389468614644,False,False
+La liga,5,wide,3,goals_draw,75,0.9,3.079104873602552,False,False
+La liga,5,wide,3,goals_draw,100,1.4,3.857557664109778,False,False
+La liga,5,wide,3,xg_draw,25,1.0,7.5216788019796565,False,False
+La liga,5,wide,3,xg_draw,50,1.2,5.234330939929154,False,False
+La liga,5,wide,3,xg_draw,75,1.0,3.0509466201822844,False,False
+La liga,5,wide,3,xg_draw,100,1.6,6.14994276364664,False,False
+La liga,5,wide,4,goals_original,25,0.8,7.586082408199287,False,False
+La liga,5,wide,4,goals_original,50,0.9,5.067892980025876,False,False
+La liga,5,wide,4,goals_original,75,0.9,3.2516554164317584,False,False
+La liga,5,wide,4,goals_original,100,1.3,5.054644736314892,False,False
+La liga,5,wide,4,xg_original,25,1.0,7.59221424386998,False,False
+La liga,5,wide,4,xg_original,50,1.2,5.0606191244437415,False,False
+La liga,5,wide,4,xg_original,75,1.3,3.1658966631587036,False,False
+La liga,5,wide,4,xg_original,100,1.6,6.589415741906512,False,False
+La liga,5,wide,4,goals_draw,25,0.8,7.196463806926962,False,False
+La liga,5,wide,4,goals_draw,50,0.9,5.058995650698529,False,False
+La liga,5,wide,4,goals_draw,75,0.9,3.228856878412929,False,False
+La liga,5,wide,4,goals_draw,100,1.4,3.7349890598760283,False,False
+La liga,5,wide,4,xg_draw,25,1.0,7.009934621281497,False,False
+La liga,5,wide,4,xg_draw,50,1.3,4.942343610818854,False,False
+La liga,5,wide,4,xg_draw,75,1.4,3.2031390704378557,False,False
+La liga,5,wide,4,xg_draw,100,1.6,5.961380615085728,False,False
+La liga,5,wide,5,goals_original,25,0.8,8.215913478550236,False,False
+La liga,5,wide,5,goals_original,50,0.9,5.452206395522426,False,False
+La liga,5,wide,5,goals_original,75,0.9,3.1796746822578634,False,False
+La liga,5,wide,5,goals_original,100,1.2,5.136880893801431,False,False
+La liga,5,wide,5,xg_original,25,1.1,7.839740258738933,False,False
+La liga,5,wide,5,xg_original,50,1.3,5.122931513881025,False,False
+La liga,5,wide,5,xg_original,75,1.1,3.0835290537135647,False,False
+La liga,5,wide,5,xg_original,100,1.6,6.728032883291219,False,False
+La liga,5,wide,5,goals_draw,25,0.8,7.68629342770262,False,False
+La liga,5,wide,5,goals_draw,50,1.0,5.447976634965624,False,False
+La liga,5,wide,5,goals_draw,75,0.9,3.1402111960024532,False,False
+La liga,5,wide,5,goals_draw,100,1.4,3.7216113048600987,False,False
+La liga,5,wide,5,xg_draw,25,1.0,7.313319944806812,False,False
+La liga,5,wide,5,xg_draw,50,1.4,4.9974274684297155,False,False
+La liga,5,wide,5,xg_draw,75,1.2,3.083002746458476,False,False
+La liga,5,wide,5,xg_draw,100,1.6,5.935637901361559,False,False
+La liga,2,standard,1,goals_original,25,0.8,8.12528630928042,False,False
+La liga,2,standard,1,goals_original,50,0.8,5.363392317721823,False,False
+La liga,2,standard,1,goals_original,75,1.0,3.1141190790728848,False,False
+La liga,2,standard,1,goals_original,100,1.3,5.4465088359079195,False,False
+La liga,2,standard,1,xg_original,25,0.9,8.028560897627308,False,False
+La liga,2,standard,1,xg_original,50,1.1,4.969906335498837,False,False
+La liga,2,standard,1,xg_original,75,1.1,2.9534929998355905,False,False
+La liga,2,standard,1,xg_original,100,1.5,7.130349668132663,False,False
+La liga,2,standard,1,goals_draw,25,0.7,7.238188347212413,False,False
+La liga,2,standard,1,goals_draw,50,0.9,5.013571627834285,False,False
+La liga,2,standard,1,goals_draw,75,1.0,3.048608722727677,False,False
+La liga,2,standard,1,goals_draw,100,1.4,3.74640150415405,False,False
+La liga,2,standard,1,xg_draw,25,1.0,7.262055338756437,False,False
+La liga,2,standard,1,xg_draw,50,1.2,4.562992339882029,False,False
+La liga,2,standard,1,xg_draw,75,1.1,2.9395109103904655,False,False
+La liga,2,standard,1,xg_draw,100,1.6,6.358071294726048,False,False
+La liga,2,standard,2,goals_original,25,0.8,7.9790570315075104,False,False
+La liga,2,standard,2,goals_original,50,0.9,5.320975694703851,False,False
+La liga,2,standard,2,goals_original,75,0.9,3.202444039755776,False,False
+La liga,2,standard,2,goals_original,100,1.3,4.948724135952026,False,False
+La liga,2,standard,2,xg_original,25,1.1,7.6039921548825475,False,False
+La liga,2,standard,2,xg_original,50,1.3,5.264976800201198,False,False
+La liga,2,standard,2,xg_original,75,1.1,3.185133931502836,False,False
+La liga,2,standard,2,xg_original,100,1.7,6.324349915852723,False,False
+La liga,2,standard,2,goals_draw,25,0.8,7.687340164019314,False,False
+La liga,2,standard,2,goals_draw,50,1.0,5.487178001564809,False,False
+La liga,2,standard,2,goals_draw,75,0.8,3.1743505748347185,False,False
+La liga,2,standard,2,goals_draw,100,1.3,3.761706859199452,False,False
+La liga,2,standard,2,xg_draw,25,1.1,7.2211044302388645,False,False
+La liga,2,standard,2,xg_draw,50,1.5,5.2928256028890805,False,False
+La liga,2,standard,2,xg_draw,75,1.3,3.210107428994998,False,False
+La liga,2,standard,2,xg_draw,100,1.6,5.784279042892938,False,False
+La liga,2,wide,1,goals_original,25,0.8,8.12528630928042,False,False
+La liga,2,wide,1,goals_original,50,0.8,5.363392317721823,False,False
+La liga,2,wide,1,goals_original,75,1.0,3.1141190790728848,False,False
+La liga,2,wide,1,goals_original,100,1.3,5.4465088359079195,False,False
+La liga,2,wide,1,xg_original,25,0.9,8.028560897627308,False,False
+La liga,2,wide,1,xg_original,50,1.1,4.969906335498837,False,False
+La liga,2,wide,1,xg_original,75,1.1,2.9534929998355905,False,False
+La liga,2,wide,1,xg_original,100,1.5,7.130349668132663,False,False
+La liga,2,wide,1,goals_draw,25,0.7,7.238188347212413,False,False
+La liga,2,wide,1,goals_draw,50,0.9,5.013571627834285,False,False
+La liga,2,wide,1,goals_draw,75,1.0,3.048608722727677,False,False
+La liga,2,wide,1,goals_draw,100,1.4,3.74640150415405,False,False
+La liga,2,wide,1,xg_draw,25,1.0,7.262055338756437,False,False
+La liga,2,wide,1,xg_draw,50,1.2,4.562992339882029,False,False
+La liga,2,wide,1,xg_draw,75,1.1,2.9395109103904655,False,False
+La liga,2,wide,1,xg_draw,100,1.6,6.358071294726048,False,False
+La liga,2,wide,2,goals_original,25,0.8,7.9790570315075104,False,False
+La liga,2,wide,2,goals_original,50,0.9,5.320975694703851,False,False
+La liga,2,wide,2,goals_original,75,0.9,3.202444039755776,False,False
+La liga,2,wide,2,goals_original,100,1.3,4.948724135952026,False,False
+La liga,2,wide,2,xg_original,25,1.1,7.6039921548825475,False,False
+La liga,2,wide,2,xg_original,50,1.3,5.264976800201198,False,False
+La liga,2,wide,2,xg_original,75,1.1,3.185133931502836,False,False
+La liga,2,wide,2,xg_original,100,1.7,6.324349915852723,False,False
+La liga,2,wide,2,goals_draw,25,0.8,7.687340164019314,False,False
+La liga,2,wide,2,goals_draw,50,1.0,5.487178001564809,False,False
+La liga,2,wide,2,goals_draw,75,0.8,3.1743505748347185,False,False
+La liga,2,wide,2,goals_draw,100,1.3,3.761706859199452,False,False
+La liga,2,wide,2,xg_draw,25,1.1,7.2211044302388645,False,False
+La liga,2,wide,2,xg_draw,50,1.5,5.2928256028890805,False,False
+La liga,2,wide,2,xg_draw,75,1.3,3.210107428994998,False,False
+La liga,2,wide,2,xg_draw,100,1.6,5.784279042892938,False,False
+Serie A,5,standard,1,goals_original,25,0.8,8.004424939199941,False,False
+Serie A,5,standard,1,goals_original,50,0.9,5.351848216778135,False,False
+Serie A,5,standard,1,goals_original,75,0.9,3.529271687599318,False,False
+Serie A,5,standard,1,goals_original,100,1.4,4.888762459420212,False,False
+Serie A,5,standard,1,xg_original,25,1.0,7.362372261138264,False,False
+Serie A,5,standard,1,xg_original,50,1.1,5.299295119889139,False,False
+Serie A,5,standard,1,xg_original,75,1.0,3.483093210935812,False,False
+Serie A,5,standard,1,xg_original,100,1.4,6.527060621205058,False,False
+Serie A,5,standard,1,goals_draw,25,0.9,7.541238228414396,False,False
+Serie A,5,standard,1,goals_draw,50,1.0,5.1597410789466815,False,False
+Serie A,5,standard,1,goals_draw,75,0.8,3.41930707304977,False,False
+Serie A,5,standard,1,goals_draw,100,1.4,3.205623232763513,False,False
+Serie A,5,standard,1,xg_draw,25,1.1,6.928886667588739,False,False
+Serie A,5,standard,1,xg_draw,50,1.2,5.015170694721192,False,False
+Serie A,5,standard,1,xg_draw,75,1.0,3.3687500632578087,False,False
+Serie A,5,standard,1,xg_draw,100,1.5,5.6812802461243965,False,False
+Serie A,5,standard,2,goals_original,25,0.8,8.111445022289129,False,False
+Serie A,5,standard,2,goals_original,50,0.9,5.346204766967321,False,False
+Serie A,5,standard,2,goals_original,75,0.9,3.3604059163066906,False,False
+Serie A,5,standard,2,goals_original,100,1.4,5.124720159863981,False,False
+Serie A,5,standard,2,xg_original,25,1.0,7.359613641257037,False,False
+Serie A,5,standard,2,xg_original,50,1.1,5.280170445795244,False,False
+Serie A,5,standard,2,xg_original,75,1.0,3.3120168808590273,False,False
+Serie A,5,standard,2,xg_original,100,1.4,6.885951308862348,False,False
+Serie A,5,standard,2,goals_draw,25,0.9,7.406219491805411,False,False
+Serie A,5,standard,2,goals_draw,50,1.0,5.018480989558118,False,False
+Serie A,5,standard,2,goals_draw,75,0.9,3.274970216138358,False,False
+Serie A,5,standard,2,goals_draw,100,1.5,2.9428179941115133,False,False
+Serie A,5,standard,2,xg_draw,25,1.1,7.000834691852981,False,False
+Serie A,5,standard,2,xg_draw,50,1.2,4.924667529614033,False,False
+Serie A,5,standard,2,xg_draw,75,1.1,3.178173195960627,False,False
+Serie A,5,standard,2,xg_draw,100,1.6,5.982894966005141,False,False
+Serie A,5,standard,3,goals_original,25,0.7,8.04585601629843,False,False
+Serie A,5,standard,3,goals_original,50,0.9,5.157448571701117,False,False
+Serie A,5,standard,3,goals_original,75,0.8,3.248646694166907,False,False
+Serie A,5,standard,3,goals_original,100,1.3,5.007029844280237,False,False
+Serie A,5,standard,3,xg_original,25,1.0,7.442774641813979,False,False
+Serie A,5,standard,3,xg_original,50,1.1,5.198235422046707,False,False
+Serie A,5,standard,3,xg_original,75,0.9,3.271379893760534,False,False
+Serie A,5,standard,3,xg_original,100,1.4,6.501501929871457,False,False
+Serie A,5,standard,3,goals_draw,25,0.7,7.453515846271783,False,False
+Serie A,5,standard,3,goals_draw,50,1.0,4.880100274251868,False,False
+Serie A,5,standard,3,goals_draw,75,0.8,3.108721430681693,False,False
+Serie A,5,standard,3,goals_draw,100,1.4,3.1395332296436242,False,False
+Serie A,5,standard,3,xg_draw,25,1.0,6.9548197413133135,False,False
+Serie A,5,standard,3,xg_draw,50,1.2,4.8605204071931,False,False
+Serie A,5,standard,3,xg_draw,75,0.9,3.09825396141163,False,False
+Serie A,5,standard,3,xg_draw,100,1.5,5.876941307028686,False,False
+Serie A,5,standard,4,goals_original,25,0.7,8.000358705579767,False,False
+Serie A,5,standard,4,goals_original,50,0.9,5.452828143982039,False,False
+Serie A,5,standard,4,goals_original,75,0.6,3.3338127680052607,False,False
+Serie A,5,standard,4,goals_original,100,1.3,4.912855190799318,False,False
+Serie A,5,standard,4,xg_original,25,1.0,7.19111931717368,False,False
+Serie A,5,standard,4,xg_original,50,1.1,5.19753040841757,False,False
+Serie A,5,standard,4,xg_original,75,0.7,3.2915870618043472,False,False
+Serie A,5,standard,4,xg_original,100,1.3,6.714567877750161,False,False
+Serie A,5,standard,4,goals_draw,25,0.7,7.644529423973511,False,False
+Serie A,5,standard,4,goals_draw,50,0.9,5.155769330573201,False,False
+Serie A,5,standard,4,goals_draw,75,0.7,3.2095012714911713,False,False
+Serie A,5,standard,4,goals_draw,100,1.4,2.99513189032193,False,False
+Serie A,5,standard,4,xg_draw,25,1.0,6.963648395494575,False,False
+Serie A,5,standard,4,xg_draw,50,1.2,4.763989907092093,False,False
+Serie A,5,standard,4,xg_draw,75,0.9,3.1637766646645837,False,False
+Serie A,5,standard,4,xg_draw,100,1.5,6.0638639637635,False,False
+Serie A,5,standard,5,goals_original,25,0.8,8.070777781698247,False,False
+Serie A,5,standard,5,goals_original,50,0.9,5.441585552524089,False,False
+Serie A,5,standard,5,goals_original,75,0.9,3.4657728239914745,False,False
+Serie A,5,standard,5,goals_original,100,1.3,4.967630356918283,False,False
+Serie A,5,standard,5,xg_original,25,1.0,7.014002478064546,False,False
+Serie A,5,standard,5,xg_original,50,1.1,5.148136146777249,False,False
+Serie A,5,standard,5,xg_original,75,1.0,3.389073279945549,False,False
+Serie A,5,standard,5,xg_original,100,1.4,6.44047861165529,False,False
+Serie A,5,standard,5,goals_draw,25,0.8,7.496505224173353,False,False
+Serie A,5,standard,5,goals_draw,50,1.0,5.132535320062472,False,False
+Serie A,5,standard,5,goals_draw,75,0.9,3.377545056834697,False,False
+Serie A,5,standard,5,goals_draw,100,1.4,3.261097510479317,False,False
+Serie A,5,standard,5,xg_draw,25,1.1,6.65318075746608,False,False
+Serie A,5,standard,5,xg_draw,50,1.2,4.765738942960842,False,False
+Serie A,5,standard,5,xg_draw,75,1.0,3.265353547515138,False,False
+Serie A,5,standard,5,xg_draw,100,1.5,5.814844918878061,False,False
+Serie A,5,wide,1,goals_original,25,0.8,8.004424939199941,False,False
+Serie A,5,wide,1,goals_original,50,0.9,5.351848216778135,False,False
+Serie A,5,wide,1,goals_original,75,0.9,3.529271687599318,False,False
+Serie A,5,wide,1,goals_original,100,1.4,4.888762459420212,False,False
+Serie A,5,wide,1,xg_original,25,1.0,7.362372261138264,False,False
+Serie A,5,wide,1,xg_original,50,1.1,5.299295119889139,False,False
+Serie A,5,wide,1,xg_original,75,1.0,3.483093210935812,False,False
+Serie A,5,wide,1,xg_original,100,1.4,6.527060621205058,False,False
+Serie A,5,wide,1,goals_draw,25,0.9,7.541238228414396,False,False
+Serie A,5,wide,1,goals_draw,50,1.0,5.1597410789466815,False,False
+Serie A,5,wide,1,goals_draw,75,0.8,3.41930707304977,False,False
+Serie A,5,wide,1,goals_draw,100,1.4,3.205623232763513,False,False
+Serie A,5,wide,1,xg_draw,25,1.1,6.928886667588739,False,False
+Serie A,5,wide,1,xg_draw,50,1.2,5.015170694721192,False,False
+Serie A,5,wide,1,xg_draw,75,1.0,3.3687500632578087,False,False
+Serie A,5,wide,1,xg_draw,100,1.5,5.6812802461243965,False,False
+Serie A,5,wide,2,goals_original,25,0.8,8.111445022289129,False,False
+Serie A,5,wide,2,goals_original,50,0.9,5.346204766967321,False,False
+Serie A,5,wide,2,goals_original,75,0.9,3.3604059163066906,False,False
+Serie A,5,wide,2,goals_original,100,1.4,5.124720159863981,False,False
+Serie A,5,wide,2,xg_original,25,1.0,7.359613641257037,False,False
+Serie A,5,wide,2,xg_original,50,1.1,5.280170445795244,False,False
+Serie A,5,wide,2,xg_original,75,1.0,3.3120168808590273,False,False
+Serie A,5,wide,2,xg_original,100,1.4,6.885951308862348,False,False
+Serie A,5,wide,2,goals_draw,25,0.9,7.406219491805411,False,False
+Serie A,5,wide,2,goals_draw,50,1.0,5.018480989558118,False,False
+Serie A,5,wide,2,goals_draw,75,0.9,3.274970216138358,False,False
+Serie A,5,wide,2,goals_draw,100,1.5,2.9428179941115133,False,False
+Serie A,5,wide,2,xg_draw,25,1.1,7.000834691852981,False,False
+Serie A,5,wide,2,xg_draw,50,1.2,4.924667529614033,False,False
+Serie A,5,wide,2,xg_draw,75,1.1,3.178173195960627,False,False
+Serie A,5,wide,2,xg_draw,100,1.6,5.982894966005141,False,False
+Serie A,5,wide,3,goals_original,25,0.7,8.04585601629843,False,False
+Serie A,5,wide,3,goals_original,50,0.9,5.157448571701117,False,False
+Serie A,5,wide,3,goals_original,75,0.8,3.248646694166907,False,False
+Serie A,5,wide,3,goals_original,100,1.3,5.007029844280237,False,False
+Serie A,5,wide,3,xg_original,25,1.0,7.442774641813979,False,False
+Serie A,5,wide,3,xg_original,50,1.1,5.198235422046707,False,False
+Serie A,5,wide,3,xg_original,75,0.9,3.271379893760534,False,False
+Serie A,5,wide,3,xg_original,100,1.4,6.501501929871457,False,False
+Serie A,5,wide,3,goals_draw,25,0.7,7.453515846271783,False,False
+Serie A,5,wide,3,goals_draw,50,1.0,4.880100274251868,False,False
+Serie A,5,wide,3,goals_draw,75,0.8,3.108721430681693,False,False
+Serie A,5,wide,3,goals_draw,100,1.4,3.1395332296436242,False,False
+Serie A,5,wide,3,xg_draw,25,1.0,6.9548197413133135,False,False
+Serie A,5,wide,3,xg_draw,50,1.2,4.8605204071931,False,False
+Serie A,5,wide,3,xg_draw,75,0.9,3.09825396141163,False,False
+Serie A,5,wide,3,xg_draw,100,1.5,5.876941307028686,False,False
+Serie A,5,wide,4,goals_original,25,0.7,8.000358705579767,False,False
+Serie A,5,wide,4,goals_original,50,0.9,5.452828143982039,False,False
+Serie A,5,wide,4,goals_original,75,0.6,3.3338127680052607,False,False
+Serie A,5,wide,4,goals_original,100,1.3,4.912855190799318,False,False
+Serie A,5,wide,4,xg_original,25,1.0,7.19111931717368,False,False
+Serie A,5,wide,4,xg_original,50,1.1,5.19753040841757,False,False
+Serie A,5,wide,4,xg_original,75,0.7,3.2915870618043472,False,False
+Serie A,5,wide,4,xg_original,100,1.3,6.714567877750161,False,False
+Serie A,5,wide,4,goals_draw,25,0.7,7.644529423973511,False,False
+Serie A,5,wide,4,goals_draw,50,0.9,5.155769330573201,False,False
+Serie A,5,wide,4,goals_draw,75,0.7,3.2095012714911713,False,False
+Serie A,5,wide,4,goals_draw,100,1.4,2.99513189032193,False,False
+Serie A,5,wide,4,xg_draw,25,1.0,6.963648395494575,False,False
+Serie A,5,wide,4,xg_draw,50,1.2,4.763989907092093,False,False
+Serie A,5,wide,4,xg_draw,75,0.9,3.1637766646645837,False,False
+Serie A,5,wide,4,xg_draw,100,1.5,6.0638639637635,False,False
+Serie A,5,wide,5,goals_original,25,0.8,8.070777781698247,False,False
+Serie A,5,wide,5,goals_original,50,0.9,5.441585552524089,False,False
+Serie A,5,wide,5,goals_original,75,0.9,3.4657728239914745,False,False
+Serie A,5,wide,5,goals_original,100,1.3,4.967630356918283,False,False
+Serie A,5,wide,5,xg_original,25,1.0,7.014002478064546,False,False
+Serie A,5,wide,5,xg_original,50,1.1,5.148136146777249,False,False
+Serie A,5,wide,5,xg_original,75,1.0,3.389073279945549,False,False
+Serie A,5,wide,5,xg_original,100,1.4,6.44047861165529,False,False
+Serie A,5,wide,5,goals_draw,25,0.8,7.496505224173353,False,False
+Serie A,5,wide,5,goals_draw,50,1.0,5.132535320062472,False,False
+Serie A,5,wide,5,goals_draw,75,0.9,3.377545056834697,False,False
+Serie A,5,wide,5,goals_draw,100,1.4,3.261097510479317,False,False
+Serie A,5,wide,5,xg_draw,25,1.1,6.65318075746608,False,False
+Serie A,5,wide,5,xg_draw,50,1.2,4.765738942960842,False,False
+Serie A,5,wide,5,xg_draw,75,1.0,3.265353547515138,False,False
+Serie A,5,wide,5,xg_draw,100,1.5,5.814844918878061,False,False
+Serie A,2,standard,1,goals_original,25,0.9,8.023249328819869,False,False
+Serie A,2,standard,1,goals_original,50,0.9,5.208390402157454,False,False
+Serie A,2,standard,1,goals_original,75,1.0,3.4359180418132085,False,False
+Serie A,2,standard,1,goals_original,100,1.4,4.910505767754789,False,False
+Serie A,2,standard,1,xg_original,25,1.1,7.671101399114397,False,False
+Serie A,2,standard,1,xg_original,50,1.0,5.385035595982105,False,False
+Serie A,2,standard,1,xg_original,75,1.1,3.380259711568321,False,False
+Serie A,2,standard,1,xg_original,100,1.5,6.61787033286555,False,False
+Serie A,2,standard,1,goals_draw,25,0.9,7.357650258660072,False,False
+Serie A,2,standard,1,goals_draw,50,1.0,4.990797312165817,False,False
+Serie A,2,standard,1,goals_draw,75,1.0,3.378257238931908,False,False
+Serie A,2,standard,1,goals_draw,100,1.5,2.9485463135210805,False,False
+Serie A,2,standard,1,xg_draw,25,1.1,7.1923263611943415,False,False
+Serie A,2,standard,1,xg_draw,50,1.3,5.147403882847583,False,False
+Serie A,2,standard,1,xg_draw,75,1.2,3.3037525864392148,False,False
+Serie A,2,standard,1,xg_draw,100,1.6,5.563066555543482,False,False
+Serie A,2,standard,2,goals_original,25,0.7,7.946119072536098,False,False
+Serie A,2,standard,2,goals_original,50,0.9,5.491575698623628,False,False
+Serie A,2,standard,2,goals_original,75,0.6,3.249369233067156,False,False
+Serie A,2,standard,2,goals_original,100,1.3,4.980820237922869,False,False
+Serie A,2,standard,2,xg_original,25,1.0,6.849913590636592,False,False
+Serie A,2,standard,2,xg_original,50,1.1,5.057625388826425,False,False
+Serie A,2,standard,2,xg_original,75,0.6,3.2284639406565923,False,False
+Serie A,2,standard,2,xg_original,100,1.3,6.442090225180809,False,False
+Serie A,2,standard,2,goals_draw,25,0.6,7.570391155655265,False,False
+Serie A,2,standard,2,goals_draw,50,0.9,5.1439237131174504,False,False
+Serie A,2,standard,2,goals_draw,75,0.7,3.1634040625578574,False,False
+Serie A,2,standard,2,goals_draw,100,1.4,3.214214481209827,False,False
+Serie A,2,standard,2,xg_draw,25,1.1,6.619958236239532,False,False
+Serie A,2,standard,2,xg_draw,50,1.2,4.576458247384203,False,False
+Serie A,2,standard,2,xg_draw,75,0.8,3.0982071598242023,False,False
+Serie A,2,standard,2,xg_draw,100,1.4,6.151488470699815,False,False
+Serie A,2,wide,1,goals_original,25,0.9,8.023249328819869,False,False
+Serie A,2,wide,1,goals_original,50,0.9,5.208390402157454,False,False
+Serie A,2,wide,1,goals_original,75,1.0,3.4359180418132085,False,False
+Serie A,2,wide,1,goals_original,100,1.4,4.910505767754789,False,False
+Serie A,2,wide,1,xg_original,25,1.1,7.671101399114397,False,False
+Serie A,2,wide,1,xg_original,50,1.0,5.385035595982105,False,False
+Serie A,2,wide,1,xg_original,75,1.1,3.380259711568321,False,False
+Serie A,2,wide,1,xg_original,100,1.5,6.61787033286555,False,False
+Serie A,2,wide,1,goals_draw,25,0.9,7.357650258660072,False,False
+Serie A,2,wide,1,goals_draw,50,1.0,4.990797312165817,False,False
+Serie A,2,wide,1,goals_draw,75,1.0,3.378257238931908,False,False
+Serie A,2,wide,1,goals_draw,100,1.5,2.9485463135210805,False,False
+Serie A,2,wide,1,xg_draw,25,1.1,7.1923263611943415,False,False
+Serie A,2,wide,1,xg_draw,50,1.3,5.147403882847583,False,False
+Serie A,2,wide,1,xg_draw,75,1.2,3.3037525864392148,False,False
+Serie A,2,wide,1,xg_draw,100,1.6,5.563066555543482,False,False
+Serie A,2,wide,2,goals_original,25,0.7,7.946119072536098,False,False
+Serie A,2,wide,2,goals_original,50,0.9,5.491575698623628,False,False
+Serie A,2,wide,2,goals_original,75,0.6,3.249369233067156,False,False
+Serie A,2,wide,2,goals_original,100,1.3,4.980820237922869,False,False
+Serie A,2,wide,2,xg_original,25,1.0,6.849913590636592,False,False
+Serie A,2,wide,2,xg_original,50,1.1,5.057625388826425,False,False
+Serie A,2,wide,2,xg_original,75,0.6,3.2284639406565923,False,False
+Serie A,2,wide,2,xg_original,100,1.3,6.442090225180809,False,False
+Serie A,2,wide,2,goals_draw,25,0.6,7.570391155655265,False,False
+Serie A,2,wide,2,goals_draw,50,0.9,5.1439237131174504,False,False
+Serie A,2,wide,2,goals_draw,75,0.7,3.1634040625578574,False,False
+Serie A,2,wide,2,goals_draw,100,1.4,3.214214481209827,False,False
+Serie A,2,wide,2,xg_draw,25,1.1,6.619958236239532,False,False
+Serie A,2,wide,2,xg_draw,50,1.2,4.576458247384203,False,False
+Serie A,2,wide,2,xg_draw,75,0.8,3.0982071598242023,False,False
+Serie A,2,wide,2,xg_draw,100,1.4,6.151488470699815,False,False
+Bundesliga,5,standard,1,goals_original,25,0.5,7.538196826545934,True,False
+Bundesliga,5,standard,1,goals_original,50,0.8,5.3826089657190535,False,False
+Bundesliga,5,standard,1,goals_original,75,0.7,2.974623312190767,False,False
+Bundesliga,5,standard,1,goals_original,100,1.3,4.194498318710771,False,False
+Bundesliga,5,standard,1,xg_original,25,0.9,7.383682152858601,False,False
+Bundesliga,5,standard,1,xg_original,50,1.3,4.914074466908319,False,False
+Bundesliga,5,standard,1,xg_original,75,1.0,2.8299328464204385,False,False
+Bundesliga,5,standard,1,xg_original,100,1.4,6.03770582088195,False,False
+Bundesliga,5,standard,1,goals_draw,25,0.6,7.09904422147048,False,False
+Bundesliga,5,standard,1,goals_draw,50,0.8,5.076810677598834,False,False
+Bundesliga,5,standard,1,goals_draw,75,0.8,2.955360156610441,False,False
+Bundesliga,5,standard,1,goals_draw,100,1.4,3.1431587906283465,False,False
+Bundesliga,5,standard,1,xg_draw,25,0.9,6.985930302954568,False,False
+Bundesliga,5,standard,1,xg_draw,50,1.2,4.650576556228195,False,False
+Bundesliga,5,standard,1,xg_draw,75,1.1,2.8024026508348707,False,False
+Bundesliga,5,standard,1,xg_draw,100,1.4,5.307801065611419,False,False
+Bundesliga,5,standard,2,goals_original,25,0.6,7.462292837855799,False,False
+Bundesliga,5,standard,2,goals_original,50,1.0,5.183733406281995,False,False
+Bundesliga,5,standard,2,goals_original,75,0.7,2.9764769288562625,False,False
+Bundesliga,5,standard,2,goals_original,100,1.3,4.1475568112450265,False,False
+Bundesliga,5,standard,2,xg_original,25,0.9,7.161387562531214,False,False
+Bundesliga,5,standard,2,xg_original,50,1.3,4.530515956075656,False,False
+Bundesliga,5,standard,2,xg_original,75,1.0,2.791599268096056,False,False
+Bundesliga,5,standard,2,xg_original,100,1.4,5.660436800018555,False,False
+Bundesliga,5,standard,2,goals_draw,25,0.6,7.043380650597602,False,False
+Bundesliga,5,standard,2,goals_draw,50,0.9,4.9436306490229045,False,False
+Bundesliga,5,standard,2,goals_draw,75,0.8,2.942309474044399,False,False
+Bundesliga,5,standard,2,goals_draw,100,1.4,2.899999449662251,False,False
+Bundesliga,5,standard,2,xg_draw,25,1.1,6.844252349360241,False,False
+Bundesliga,5,standard,2,xg_draw,50,1.3,4.3217892506194096,False,False
+Bundesliga,5,standard,2,xg_draw,75,1.1,2.748791861736955,False,False
+Bundesliga,5,standard,2,xg_draw,100,1.5,4.9932576138973035,False,False
+Bundesliga,5,standard,3,goals_original,25,0.5,7.0855559178713,True,False
+Bundesliga,5,standard,3,goals_original,50,0.8,5.165179658297698,False,False
+Bundesliga,5,standard,3,goals_original,75,0.7,2.927134542724349,False,False
+Bundesliga,5,standard,3,goals_original,100,1.3,4.257440478572789,False,False
+Bundesliga,5,standard,3,xg_original,25,0.9,6.7767220509200135,False,False
+Bundesliga,5,standard,3,xg_original,50,1.2,4.534389412390839,False,False
+Bundesliga,5,standard,3,xg_original,75,0.9,2.7611582662474126,False,False
+Bundesliga,5,standard,3,xg_original,100,1.4,5.844954508041118,False,False
+Bundesliga,5,standard,3,goals_draw,25,0.6,6.656163882303517,False,False
+Bundesliga,5,standard,3,goals_draw,50,0.8,4.854933616410929,False,False
+Bundesliga,5,standard,3,goals_draw,75,0.7,2.880182229405554,False,False
+Bundesliga,5,standard,3,goals_draw,100,1.3,3.0129141896286638,False,False
+Bundesliga,5,standard,3,xg_draw,25,0.9,6.369531790482515,False,False
+Bundesliga,5,standard,3,xg_draw,50,1.2,4.292008860205753,False,False
+Bundesliga,5,standard,3,xg_draw,75,1.0,2.7334062116255797,False,False
+Bundesliga,5,standard,3,xg_draw,100,1.4,5.077261544227901,False,False
+Bundesliga,5,standard,4,goals_original,25,0.6,7.76816520655963,False,False
+Bundesliga,5,standard,4,goals_original,50,0.9,5.188544377894278,False,False
+Bundesliga,5,standard,4,goals_original,75,0.8,2.7954697938867303,False,False
+Bundesliga,5,standard,4,goals_original,100,1.3,4.2330006113368075,False,False
+Bundesliga,5,standard,4,xg_original,25,1.0,7.044605825375575,False,False
+Bundesliga,5,standard,4,xg_original,50,1.3,4.670897822574536,False,False
+Bundesliga,5,standard,4,xg_original,75,1.0,2.711410439163209,False,False
+Bundesliga,5,standard,4,xg_original,100,1.5,5.949558259664336,False,False
+Bundesliga,5,standard,4,goals_draw,25,0.6,7.323252173786822,False,False
+Bundesliga,5,standard,4,goals_draw,50,0.9,4.89438930585793,False,False
+Bundesliga,5,standard,4,goals_draw,75,0.9,2.7407322234537834,False,False
+Bundesliga,5,standard,4,goals_draw,100,1.4,2.9206815278260354,False,False
+Bundesliga,5,standard,4,xg_draw,25,1.1,6.733968206238302,False,False
+Bundesliga,5,standard,4,xg_draw,50,1.3,4.4016844300165685,False,False
+Bundesliga,5,standard,4,xg_draw,75,1.1,2.6753445231155615,False,False
+Bundesliga,5,standard,4,xg_draw,100,1.5,5.343646072823748,False,False
+Bundesliga,5,standard,5,goals_original,25,0.6,7.306085004959339,False,False
+Bundesliga,5,standard,5,goals_original,50,0.9,5.282917700408418,False,False
+Bundesliga,5,standard,5,goals_original,75,0.7,2.8678132338442928,False,False
+Bundesliga,5,standard,5,goals_original,100,1.3,4.153532256365161,False,False
+Bundesliga,5,standard,5,xg_original,25,0.9,6.8684969044888495,False,False
+Bundesliga,5,standard,5,xg_original,50,1.3,4.660745288110291,False,False
+Bundesliga,5,standard,5,xg_original,75,1.0,2.770374088594865,False,False
+Bundesliga,5,standard,5,xg_original,100,1.4,5.607269245320079,False,False
+Bundesliga,5,standard,5,goals_draw,25,0.6,6.972302875009447,False,False
+Bundesliga,5,standard,5,goals_draw,50,0.8,4.988360230388464,False,False
+Bundesliga,5,standard,5,goals_draw,75,0.8,2.817852899199306,False,False
+Bundesliga,5,standard,5,goals_draw,100,1.3,2.9199961691322724,False,False
+Bundesliga,5,standard,5,xg_draw,25,0.9,6.520621713119017,False,False
+Bundesliga,5,standard,5,xg_draw,50,1.3,4.431919284750132,False,False
+Bundesliga,5,standard,5,xg_draw,75,1.0,2.723895674008835,False,False
+Bundesliga,5,standard,5,xg_draw,100,1.5,5.055044769617718,False,False
+Bundesliga,5,wide,1,goals_original,25,0.5,7.538196826545934,False,False
+Bundesliga,5,wide,1,goals_original,50,0.8,5.3826089657190535,False,False
+Bundesliga,5,wide,1,goals_original,75,0.7,2.974623312190767,False,False
+Bundesliga,5,wide,1,goals_original,100,1.3,4.194498318710771,False,False
+Bundesliga,5,wide,1,xg_original,25,0.9,7.383682152858601,False,False
+Bundesliga,5,wide,1,xg_original,50,1.3,4.914074466908319,False,False
+Bundesliga,5,wide,1,xg_original,75,1.0,2.8299328464204385,False,False
+Bundesliga,5,wide,1,xg_original,100,1.4,6.03770582088195,False,False
+Bundesliga,5,wide,1,goals_draw,25,0.6,7.09904422147048,False,False
+Bundesliga,5,wide,1,goals_draw,50,0.8,5.076810677598834,False,False
+Bundesliga,5,wide,1,goals_draw,75,0.8,2.955360156610441,False,False
+Bundesliga,5,wide,1,goals_draw,100,1.4,3.1431587906283465,False,False
+Bundesliga,5,wide,1,xg_draw,25,0.9,6.985930302954568,False,False
+Bundesliga,5,wide,1,xg_draw,50,1.2,4.650576556228195,False,False
+Bundesliga,5,wide,1,xg_draw,75,1.1,2.8024026508348707,False,False
+Bundesliga,5,wide,1,xg_draw,100,1.4,5.307801065611419,False,False
+Bundesliga,5,wide,2,goals_original,25,0.6,7.462292837855799,False,False
+Bundesliga,5,wide,2,goals_original,50,1.0,5.183733406281995,False,False
+Bundesliga,5,wide,2,goals_original,75,0.7,2.9764769288562625,False,False
+Bundesliga,5,wide,2,goals_original,100,1.3,4.1475568112450265,False,False
+Bundesliga,5,wide,2,xg_original,25,0.9,7.161387562531214,False,False
+Bundesliga,5,wide,2,xg_original,50,1.3,4.530515956075656,False,False
+Bundesliga,5,wide,2,xg_original,75,1.0,2.791599268096056,False,False
+Bundesliga,5,wide,2,xg_original,100,1.4,5.660436800018555,False,False
+Bundesliga,5,wide,2,goals_draw,25,0.6,7.043380650597602,False,False
+Bundesliga,5,wide,2,goals_draw,50,0.9,4.9436306490229045,False,False
+Bundesliga,5,wide,2,goals_draw,75,0.8,2.942309474044399,False,False
+Bundesliga,5,wide,2,goals_draw,100,1.4,2.899999449662251,False,False
+Bundesliga,5,wide,2,xg_draw,25,1.1,6.844252349360241,False,False
+Bundesliga,5,wide,2,xg_draw,50,1.3,4.3217892506194096,False,False
+Bundesliga,5,wide,2,xg_draw,75,1.1,2.748791861736955,False,False
+Bundesliga,5,wide,2,xg_draw,100,1.5,4.9932576138973035,False,False
+Bundesliga,5,wide,3,goals_original,25,0.5,7.0855559178713,False,False
+Bundesliga,5,wide,3,goals_original,50,0.8,5.165179658297698,False,False
+Bundesliga,5,wide,3,goals_original,75,0.7,2.927134542724349,False,False
+Bundesliga,5,wide,3,goals_original,100,1.3,4.257440478572789,False,False
+Bundesliga,5,wide,3,xg_original,25,0.9,6.7767220509200135,False,False
+Bundesliga,5,wide,3,xg_original,50,1.2,4.534389412390839,False,False
+Bundesliga,5,wide,3,xg_original,75,0.9,2.7611582662474126,False,False
+Bundesliga,5,wide,3,xg_original,100,1.4,5.844954508041118,False,False
+Bundesliga,5,wide,3,goals_draw,25,0.6,6.656163882303517,False,False
+Bundesliga,5,wide,3,goals_draw,50,0.8,4.854933616410929,False,False
+Bundesliga,5,wide,3,goals_draw,75,0.7,2.880182229405554,False,False
+Bundesliga,5,wide,3,goals_draw,100,1.3,3.0129141896286638,False,False
+Bundesliga,5,wide,3,xg_draw,25,0.9,6.369531790482515,False,False
+Bundesliga,5,wide,3,xg_draw,50,1.2,4.292008860205753,False,False
+Bundesliga,5,wide,3,xg_draw,75,1.0,2.7334062116255797,False,False
+Bundesliga,5,wide,3,xg_draw,100,1.4,5.077261544227901,False,False
+Bundesliga,5,wide,4,goals_original,25,0.6,7.76816520655963,False,False
+Bundesliga,5,wide,4,goals_original,50,0.9,5.188544377894278,False,False
+Bundesliga,5,wide,4,goals_original,75,0.8,2.7954697938867303,False,False
+Bundesliga,5,wide,4,goals_original,100,1.3,4.2330006113368075,False,False
+Bundesliga,5,wide,4,xg_original,25,1.0,7.044605825375575,False,False
+Bundesliga,5,wide,4,xg_original,50,1.3,4.670897822574536,False,False
+Bundesliga,5,wide,4,xg_original,75,1.0,2.711410439163209,False,False
+Bundesliga,5,wide,4,xg_original,100,1.5,5.949558259664336,False,False
+Bundesliga,5,wide,4,goals_draw,25,0.6,7.323252173786822,False,False
+Bundesliga,5,wide,4,goals_draw,50,0.9,4.89438930585793,False,False
+Bundesliga,5,wide,4,goals_draw,75,0.9,2.7407322234537834,False,False
+Bundesliga,5,wide,4,goals_draw,100,1.4,2.9206815278260354,False,False
+Bundesliga,5,wide,4,xg_draw,25,1.1,6.733968206238302,False,False
+Bundesliga,5,wide,4,xg_draw,50,1.3,4.4016844300165685,False,False
+Bundesliga,5,wide,4,xg_draw,75,1.1,2.6753445231155615,False,False
+Bundesliga,5,wide,4,xg_draw,100,1.5,5.343646072823748,False,False
+Bundesliga,5,wide,5,goals_original,25,0.6,7.306085004959339,False,False
+Bundesliga,5,wide,5,goals_original,50,0.9,5.282917700408418,False,False
+Bundesliga,5,wide,5,goals_original,75,0.7,2.8678132338442928,False,False
+Bundesliga,5,wide,5,goals_original,100,1.3,4.153532256365161,False,False
+Bundesliga,5,wide,5,xg_original,25,0.9,6.8684969044888495,False,False
+Bundesliga,5,wide,5,xg_original,50,1.3,4.660745288110291,False,False
+Bundesliga,5,wide,5,xg_original,75,1.0,2.770374088594865,False,False
+Bundesliga,5,wide,5,xg_original,100,1.4,5.607269245320079,False,False
+Bundesliga,5,wide,5,goals_draw,25,0.6,6.972302875009447,False,False
+Bundesliga,5,wide,5,goals_draw,50,0.8,4.988360230388464,False,False
+Bundesliga,5,wide,5,goals_draw,75,0.8,2.817852899199306,False,False
+Bundesliga,5,wide,5,goals_draw,100,1.3,2.9199961691322724,False,False
+Bundesliga,5,wide,5,xg_draw,25,0.9,6.520621713119017,False,False
+Bundesliga,5,wide,5,xg_draw,50,1.3,4.431919284750132,False,False
+Bundesliga,5,wide,5,xg_draw,75,1.0,2.723895674008835,False,False
+Bundesliga,5,wide,5,xg_draw,100,1.5,5.055044769617718,False,False
+Bundesliga,2,standard,1,goals_original,25,0.6,7.316214930208183,False,False
+Bundesliga,2,standard,1,goals_original,50,1.0,5.341628432593184,False,False
+Bundesliga,2,standard,1,goals_original,75,0.6,3.1805036126128448,False,False
+Bundesliga,2,standard,1,goals_original,100,1.3,4.0682884519457305,False,False
+Bundesliga,2,standard,1,xg_original,25,0.8,7.465199422012907,False,False
+Bundesliga,2,standard,1,xg_original,50,1.3,4.720497625284964,False,False
+Bundesliga,2,standard,1,xg_original,75,1.0,2.9382449831567974,False,False
+Bundesliga,2,standard,1,xg_original,100,1.4,5.8235847404805545,False,False
+Bundesliga,2,standard,1,goals_draw,25,0.6,6.849604474375143,False,False
+Bundesliga,2,standard,1,goals_draw,50,0.8,5.07584109065761,False,False
+Bundesliga,2,standard,1,goals_draw,75,0.7,3.1534446644737297,False,False
+Bundesliga,2,standard,1,goals_draw,100,1.4,3.1245002546432135,False,False
+Bundesliga,2,standard,1,xg_draw,25,0.9,7.0555874973872,False,False
+Bundesliga,2,standard,1,xg_draw,50,1.2,4.482223963078821,False,False
+Bundesliga,2,standard,1,xg_draw,75,1.1,2.911957692679294,False,False
+Bundesliga,2,standard,1,xg_draw,100,1.4,5.025057259794059,False,False
+Bundesliga,2,standard,2,goals_original,25,0.5,7.557404117468863,True,False
+Bundesliga,2,standard,2,goals_original,50,0.9,5.143845947966835,False,False
+Bundesliga,2,standard,2,goals_original,75,0.9,2.5936257475971183,False,False
+Bundesliga,2,standard,2,goals_original,100,1.3,4.326122938546497,False,False
+Bundesliga,2,standard,2,xg_original,25,1.0,6.59203167231066,False,False
+Bundesliga,2,standard,2,xg_original,50,1.3,4.60539638238873,False,False
+Bundesliga,2,standard,2,xg_original,75,1.0,2.6100638666134386,False,False
+Bundesliga,2,standard,2,xg_original,100,1.4,5.822039548642892,False,False
+Bundesliga,2,standard,2,goals_draw,25,0.5,7.172493802802301,True,False
+Bundesliga,2,standard,2,goals_draw,50,0.8,4.832308522267657,False,False
+Bundesliga,2,standard,2,goals_draw,75,0.9,2.571369437658336,False,False
+Bundesliga,2,standard,2,goals_draw,100,1.4,2.8548643402385223,False,False
+Bundesliga,2,standard,2,xg_draw,25,1.1,6.336574210604891,False,False
+Bundesliga,2,standard,2,xg_draw,50,1.3,4.342519491534427,False,False
+Bundesliga,2,standard,2,xg_draw,75,1.1,2.564038333553537,False,False
+Bundesliga,2,standard,2,xg_draw,100,1.5,5.287351108674605,False,False
+Bundesliga,2,wide,1,goals_original,25,0.6,7.316214930208183,False,False
+Bundesliga,2,wide,1,goals_original,50,1.0,5.341628432593184,False,False
+Bundesliga,2,wide,1,goals_original,75,0.6,3.1805036126128448,False,False
+Bundesliga,2,wide,1,goals_original,100,1.3,4.0682884519457305,False,False
+Bundesliga,2,wide,1,xg_original,25,0.8,7.465199422012907,False,False
+Bundesliga,2,wide,1,xg_original,50,1.3,4.720497625284964,False,False
+Bundesliga,2,wide,1,xg_original,75,1.0,2.9382449831567974,False,False
+Bundesliga,2,wide,1,xg_original,100,1.4,5.8235847404805545,False,False
+Bundesliga,2,wide,1,goals_draw,25,0.6,6.849604474375143,False,False
+Bundesliga,2,wide,1,goals_draw,50,0.8,5.07584109065761,False,False
+Bundesliga,2,wide,1,goals_draw,75,0.7,3.1534446644737297,False,False
+Bundesliga,2,wide,1,goals_draw,100,1.4,3.1245002546432135,False,False
+Bundesliga,2,wide,1,xg_draw,25,0.9,7.0555874973872,False,False
+Bundesliga,2,wide,1,xg_draw,50,1.2,4.482223963078821,False,False
+Bundesliga,2,wide,1,xg_draw,75,1.1,2.911957692679294,False,False
+Bundesliga,2,wide,1,xg_draw,100,1.4,5.025057259794059,False,False
+Bundesliga,2,wide,2,goals_original,25,0.5,7.557404117468863,False,False
+Bundesliga,2,wide,2,goals_original,50,0.9,5.143845947966835,False,False
+Bundesliga,2,wide,2,goals_original,75,0.9,2.5936257475971183,False,False
+Bundesliga,2,wide,2,goals_original,100,1.3,4.326122938546497,False,False
+Bundesliga,2,wide,2,xg_original,25,1.0,6.59203167231066,False,False
+Bundesliga,2,wide,2,xg_original,50,1.3,4.60539638238873,False,False
+Bundesliga,2,wide,2,xg_original,75,1.0,2.6100638666134386,False,False
+Bundesliga,2,wide,2,xg_original,100,1.4,5.822039548642892,False,False
+Bundesliga,2,wide,2,goals_draw,25,0.5,7.172493802802301,False,False
+Bundesliga,2,wide,2,goals_draw,50,0.8,4.832308522267657,False,False
+Bundesliga,2,wide,2,goals_draw,75,0.9,2.571369437658336,False,False
+Bundesliga,2,wide,2,goals_draw,100,1.4,2.8548643402385223,False,False
+Bundesliga,2,wide,2,xg_draw,25,1.1,6.336574210604891,False,False
+Bundesliga,2,wide,2,xg_draw,50,1.3,4.342519491534427,False,False
+Bundesliga,2,wide,2,xg_draw,75,1.1,2.564038333553537,False,False
+Bundesliga,2,wide,2,xg_draw,100,1.5,5.287351108674605,False,False
+RFPL,5,standard,1,goals_original,25,0.5,6.854417174333916,True,False
+RFPL,5,standard,1,goals_original,50,0.7,4.905284493867484,False,False
+RFPL,5,standard,1,goals_original,75,1.1,2.947086884222502,False,False
+RFPL,5,standard,1,goals_original,100,1.1,4.557020933177343,False,False
+RFPL,5,standard,1,xg_original,25,0.8,6.329961055063776,False,False
+RFPL,5,standard,1,xg_original,50,1.0,4.736935872971393,False,False
+RFPL,5,standard,1,xg_original,75,1.3,2.947295065841698,False,False
+RFPL,5,standard,1,xg_original,100,1.2,5.68572931112329,False,False
+RFPL,5,standard,1,goals_draw,25,0.5,6.687766695072754,True,False
+RFPL,5,standard,1,goals_draw,50,0.7,4.7026862923797434,False,False
+RFPL,5,standard,1,goals_draw,75,1.2,2.935598374017615,False,False
+RFPL,5,standard,1,goals_draw,100,1.3,3.445496529502152,False,False
+RFPL,5,standard,1,xg_draw,25,0.9,6.002175297667902,False,False
+RFPL,5,standard,1,xg_draw,50,1.0,4.498357882991502,False,False
+RFPL,5,standard,1,xg_draw,75,1.4,2.9037671287953795,False,False
+RFPL,5,standard,1,xg_draw,100,1.3,5.116289618459437,False,False
+RFPL,5,standard,2,goals_original,25,0.5,6.654549838525881,True,False
+RFPL,5,standard,2,goals_original,50,0.7,4.782570213371114,False,False
+RFPL,5,standard,2,goals_original,75,0.9,3.188320069851489,False,False
+RFPL,5,standard,2,goals_original,100,1.2,4.254743056845403,False,False
+RFPL,5,standard,2,xg_original,25,0.7,6.23579979569169,False,False
+RFPL,5,standard,2,xg_original,50,0.8,4.609847452934784,False,False
+RFPL,5,standard,2,xg_original,75,1.0,3.178872754393189,False,False
+RFPL,5,standard,2,xg_original,100,1.2,5.5199328170171365,False,False
+RFPL,5,standard,2,goals_draw,25,0.5,6.2810938513586665,True,False
+RFPL,5,standard,2,goals_draw,50,0.7,4.591108367813842,False,False
+RFPL,5,standard,2,goals_draw,75,0.9,3.136456847533281,False,False
+RFPL,5,standard,2,goals_draw,100,1.3,3.177548400351001,False,False
+RFPL,5,standard,2,xg_draw,25,0.7,5.894569940482724,False,False
+RFPL,5,standard,2,xg_draw,50,0.8,4.452402838758518,False,False
+RFPL,5,standard,2,xg_draw,75,1.2,3.0901156868724273,False,False
+RFPL,5,standard,2,xg_draw,100,1.4,4.962398588680981,False,False
+RFPL,5,standard,3,goals_original,25,0.5,7.036030558806008,True,False
+RFPL,5,standard,3,goals_original,50,0.7,4.9509171470132625,False,False
+RFPL,5,standard,3,goals_original,75,1.0,3.2625781382522323,False,False
+RFPL,5,standard,3,goals_original,100,1.1,4.427543582822128,False,False
+RFPL,5,standard,3,xg_original,25,0.7,6.3286677453929165,False,False
+RFPL,5,standard,3,xg_original,50,0.9,4.711744338179478,False,False
+RFPL,5,standard,3,xg_original,75,1.0,3.1996701293106096,False,False
+RFPL,5,standard,3,xg_original,100,1.2,5.722798817381171,False,False
+RFPL,5,standard,3,goals_draw,25,0.5,7.035941162734955,True,False
+RFPL,5,standard,3,goals_draw,50,0.7,4.848106433742465,False,False
+RFPL,5,standard,3,goals_draw,75,1.1,3.1972782122271246,False,False
+RFPL,5,standard,3,goals_draw,100,1.3,3.226459632261333,False,False
+RFPL,5,standard,3,xg_draw,25,0.7,6.335089663976445,False,False
+RFPL,5,standard,3,xg_draw,50,0.9,4.569440230777225,False,False
+RFPL,5,standard,3,xg_draw,75,1.2,3.141241434357823,False,False
+RFPL,5,standard,3,xg_draw,100,1.4,4.8124667353025306,False,False
+RFPL,5,standard,4,goals_original,25,0.5,6.67442720976268,True,False
+RFPL,5,standard,4,goals_original,50,0.7,4.748127718521644,False,False
+RFPL,5,standard,4,goals_original,75,1.0,3.1960674726686245,False,False
+RFPL,5,standard,4,goals_original,100,1.1,4.637154837788929,False,False
+RFPL,5,standard,4,xg_original,25,0.7,6.355834365215522,False,False
+RFPL,5,standard,4,xg_original,50,0.9,4.5748608671816315,False,False
+RFPL,5,standard,4,xg_original,75,1.2,3.223920204795033,False,False
+RFPL,5,standard,4,xg_original,100,1.3,5.783341061337251,False,False
+RFPL,5,standard,4,goals_draw,25,0.5,6.3797311927225735,True,False
+RFPL,5,standard,4,goals_draw,50,0.8,4.557081433824255,False,False
+RFPL,5,standard,4,goals_draw,75,1.1,3.1341428968366527,False,False
+RFPL,5,standard,4,goals_draw,100,1.2,3.553350280879068,False,False
+RFPL,5,standard,4,xg_draw,25,0.7,6.0923466292324076,False,False
+RFPL,5,standard,4,xg_draw,50,0.9,4.378567528255507,False,False
+RFPL,5,standard,4,xg_draw,75,1.4,3.1439596753020194,False,False
+RFPL,5,standard,4,xg_draw,100,1.4,4.973314082272658,False,False
+RFPL,5,standard,5,goals_original,25,0.5,6.619971423809771,True,False
+RFPL,5,standard,5,goals_original,50,0.7,4.896213929062483,False,False
+RFPL,5,standard,5,goals_original,75,1.1,3.020633262787611,False,False
+RFPL,5,standard,5,goals_original,100,1.1,4.565979329528159,False,False
+RFPL,5,standard,5,xg_original,25,0.7,6.095212987371942,False,False
+RFPL,5,standard,5,xg_original,50,0.9,4.620930465370071,False,False
+RFPL,5,standard,5,xg_original,75,1.3,2.969325965477405,False,False
+RFPL,5,standard,5,xg_original,100,1.2,5.577756505891653,False,False
+RFPL,5,standard,5,goals_draw,25,0.5,6.417613013662237,True,False
+RFPL,5,standard,5,goals_draw,50,0.7,4.768030323415271,False,False
+RFPL,5,standard,5,goals_draw,75,1.1,3.021822625055437,False,False
+RFPL,5,standard,5,goals_draw,100,1.2,3.402614521457515,False,False
+RFPL,5,standard,5,xg_draw,25,0.7,5.806843093867709,False,False
+RFPL,5,standard,5,xg_draw,50,0.9,4.464802784549836,False,False
+RFPL,5,standard,5,xg_draw,75,1.3,2.9557066749407976,False,False
+RFPL,5,standard,5,xg_draw,100,1.4,4.971903901408606,False,False
+RFPL,5,wide,1,goals_original,25,0.5,6.854417174333916,False,False
+RFPL,5,wide,1,goals_original,50,0.7,4.905284493867484,False,False
+RFPL,5,wide,1,goals_original,75,1.1,2.947086884222502,False,False
+RFPL,5,wide,1,goals_original,100,1.1,4.557020933177343,False,False
+RFPL,5,wide,1,xg_original,25,0.8,6.329961055063776,False,False
+RFPL,5,wide,1,xg_original,50,1.0,4.736935872971393,False,False
+RFPL,5,wide,1,xg_original,75,1.3,2.947295065841698,False,False
+RFPL,5,wide,1,xg_original,100,1.2,5.68572931112329,False,False
+RFPL,5,wide,1,goals_draw,25,0.5,6.687766695072754,False,False
+RFPL,5,wide,1,goals_draw,50,0.7,4.7026862923797434,False,False
+RFPL,5,wide,1,goals_draw,75,1.2,2.935598374017615,False,False
+RFPL,5,wide,1,goals_draw,100,1.3,3.445496529502152,False,False
+RFPL,5,wide,1,xg_draw,25,0.9,6.002175297667902,False,False
+RFPL,5,wide,1,xg_draw,50,1.0,4.498357882991502,False,False
+RFPL,5,wide,1,xg_draw,75,1.4,2.9037671287953795,False,False
+RFPL,5,wide,1,xg_draw,100,1.3,5.116289618459437,False,False
+RFPL,5,wide,2,goals_original,25,0.5,6.654549838525881,False,False
+RFPL,5,wide,2,goals_original,50,0.7,4.782570213371114,False,False
+RFPL,5,wide,2,goals_original,75,0.9,3.188320069851489,False,False
+RFPL,5,wide,2,goals_original,100,1.2,4.254743056845403,False,False
+RFPL,5,wide,2,xg_original,25,0.7,6.23579979569169,False,False
+RFPL,5,wide,2,xg_original,50,0.8,4.609847452934784,False,False
+RFPL,5,wide,2,xg_original,75,1.0,3.178872754393189,False,False
+RFPL,5,wide,2,xg_original,100,1.2,5.5199328170171365,False,False
+RFPL,5,wide,2,goals_draw,25,0.5,6.2810938513586665,False,False
+RFPL,5,wide,2,goals_draw,50,0.7,4.591108367813842,False,False
+RFPL,5,wide,2,goals_draw,75,0.9,3.136456847533281,False,False
+RFPL,5,wide,2,goals_draw,100,1.3,3.177548400351001,False,False
+RFPL,5,wide,2,xg_draw,25,0.7,5.894569940482724,False,False
+RFPL,5,wide,2,xg_draw,50,0.8,4.452402838758518,False,False
+RFPL,5,wide,2,xg_draw,75,1.2,3.0901156868724273,False,False
+RFPL,5,wide,2,xg_draw,100,1.4,4.962398588680981,False,False
+RFPL,5,wide,3,goals_original,25,0.5,7.036030558806008,False,False
+RFPL,5,wide,3,goals_original,50,0.7,4.9509171470132625,False,False
+RFPL,5,wide,3,goals_original,75,1.0,3.2625781382522323,False,False
+RFPL,5,wide,3,goals_original,100,1.1,4.427543582822128,False,False
+RFPL,5,wide,3,xg_original,25,0.7,6.3286677453929165,False,False
+RFPL,5,wide,3,xg_original,50,0.9,4.711744338179478,False,False
+RFPL,5,wide,3,xg_original,75,1.0,3.1996701293106096,False,False
+RFPL,5,wide,3,xg_original,100,1.2,5.722798817381171,False,False
+RFPL,5,wide,3,goals_draw,25,0.5,7.035941162734955,False,False
+RFPL,5,wide,3,goals_draw,50,0.7,4.848106433742465,False,False
+RFPL,5,wide,3,goals_draw,75,1.1,3.1972782122271246,False,False
+RFPL,5,wide,3,goals_draw,100,1.3,3.226459632261333,False,False
+RFPL,5,wide,3,xg_draw,25,0.7,6.335089663976445,False,False
+RFPL,5,wide,3,xg_draw,50,0.9,4.569440230777225,False,False
+RFPL,5,wide,3,xg_draw,75,1.2,3.141241434357823,False,False
+RFPL,5,wide,3,xg_draw,100,1.4,4.8124667353025306,False,False
+RFPL,5,wide,4,goals_original,25,0.5,6.67442720976268,False,False
+RFPL,5,wide,4,goals_original,50,0.7,4.748127718521644,False,False
+RFPL,5,wide,4,goals_original,75,1.0,3.1960674726686245,False,False
+RFPL,5,wide,4,goals_original,100,1.1,4.637154837788929,False,False
+RFPL,5,wide,4,xg_original,25,0.7,6.355834365215522,False,False
+RFPL,5,wide,4,xg_original,50,0.9,4.5748608671816315,False,False
+RFPL,5,wide,4,xg_original,75,1.2,3.223920204795033,False,False
+RFPL,5,wide,4,xg_original,100,1.3,5.783341061337251,False,False
+RFPL,5,wide,4,goals_draw,25,0.5,6.3797311927225735,False,False
+RFPL,5,wide,4,goals_draw,50,0.8,4.557081433824255,False,False
+RFPL,5,wide,4,goals_draw,75,1.1,3.1341428968366527,False,False
+RFPL,5,wide,4,goals_draw,100,1.2,3.553350280879068,False,False
+RFPL,5,wide,4,xg_draw,25,0.7,6.0923466292324076,False,False
+RFPL,5,wide,4,xg_draw,50,0.9,4.378567528255507,False,False
+RFPL,5,wide,4,xg_draw,75,1.4,3.1439596753020194,False,False
+RFPL,5,wide,4,xg_draw,100,1.4,4.973314082272658,False,False
+RFPL,5,wide,5,goals_original,25,0.5,6.619971423809771,False,False
+RFPL,5,wide,5,goals_original,50,0.7,4.896213929062483,False,False
+RFPL,5,wide,5,goals_original,75,1.1,3.020633262787611,False,False
+RFPL,5,wide,5,goals_original,100,1.1,4.565979329528159,False,False
+RFPL,5,wide,5,xg_original,25,0.7,6.095212987371942,False,False
+RFPL,5,wide,5,xg_original,50,0.9,4.620930465370071,False,False
+RFPL,5,wide,5,xg_original,75,1.3,2.969325965477405,False,False
+RFPL,5,wide,5,xg_original,100,1.2,5.577756505891653,False,False
+RFPL,5,wide,5,goals_draw,25,0.5,6.417613013662237,False,False
+RFPL,5,wide,5,goals_draw,50,0.7,4.768030323415271,False,False
+RFPL,5,wide,5,goals_draw,75,1.1,3.021822625055437,False,False
+RFPL,5,wide,5,goals_draw,100,1.2,3.402614521457515,False,False
+RFPL,5,wide,5,xg_draw,25,0.7,5.806843093867709,False,False
+RFPL,5,wide,5,xg_draw,50,0.9,4.464802784549836,False,False
+RFPL,5,wide,5,xg_draw,75,1.3,2.9557066749407976,False,False
+RFPL,5,wide,5,xg_draw,100,1.4,4.971903901408606,False,False
+RFPL,2,standard,1,goals_original,25,0.5,6.9110927989065045,True,False
+RFPL,2,standard,1,goals_original,50,0.6,4.783647542123579,False,False
+RFPL,2,standard,1,goals_original,75,0.9,3.010787800930837,False,False
+RFPL,2,standard,1,goals_original,100,1.2,4.102999722526983,False,False
+RFPL,2,standard,1,xg_original,25,0.7,6.105990318784449,False,False
+RFPL,2,standard,1,xg_original,50,0.8,4.604620555170456,False,False
+RFPL,2,standard,1,xg_original,75,1.0,2.9779151161690596,False,False
+RFPL,2,standard,1,xg_original,100,1.2,5.444886127731668,False,False
+RFPL,2,standard,1,goals_draw,25,0.5,6.5814268970521494,True,False
+RFPL,2,standard,1,goals_draw,50,0.6,4.583879277598109,False,False
+RFPL,2,standard,1,goals_draw,75,0.9,2.974862854673991,False,False
+RFPL,2,standard,1,goals_draw,100,1.3,3.0115970023470675,False,False
+RFPL,2,standard,1,xg_draw,25,0.9,5.737113158425213,False,False
+RFPL,2,standard,1,xg_draw,50,0.8,4.401977885407891,False,False
+RFPL,2,standard,1,xg_draw,75,1.2,2.8823198062413304,False,False
+RFPL,2,standard,1,xg_draw,100,1.3,4.9973647435035105,False,False
+RFPL,2,standard,2,goals_original,25,0.5,6.624665683188792,True,False
+RFPL,2,standard,2,goals_original,50,0.7,4.9131001825148495,False,False
+RFPL,2,standard,2,goals_original,75,1.1,3.230759994357914,False,False
+RFPL,2,standard,2,goals_original,100,1.1,4.8251887570778695,False,False
+RFPL,2,standard,2,xg_original,25,0.7,6.432472376445148,False,False
+RFPL,2,standard,2,xg_original,50,1.0,4.645659824777395,False,False
+RFPL,2,standard,2,xg_original,75,1.4,3.2180841613488256,False,False
+RFPL,2,standard,2,xg_original,100,1.2,5.87440509450772,False,False
+RFPL,2,standard,2,goals_draw,25,0.5,6.5529020658901205,True,False
+RFPL,2,standard,2,goals_draw,50,0.8,4.75021835895082,False,False
+RFPL,2,standard,2,goals_draw,75,1.2,3.1843832039473736,False,False
+RFPL,2,standard,2,goals_draw,100,1.2,3.591882399297308,False,False
+RFPL,2,standard,2,xg_draw,25,0.7,6.254314336758044,False,False
+RFPL,2,standard,2,xg_draw,50,0.9,4.537328382233805,False,False
+RFPL,2,standard,2,xg_draw,75,1.6,3.1903773774165245,False,False
+RFPL,2,standard,2,xg_draw,100,1.4,4.8899852247552715,False,False
+RFPL,2,wide,1,goals_original,25,0.5,6.9110927989065045,False,False
+RFPL,2,wide,1,goals_original,50,0.6,4.783647542123579,False,False
+RFPL,2,wide,1,goals_original,75,0.9,3.010787800930837,False,False
+RFPL,2,wide,1,goals_original,100,1.2,4.102999722526983,False,False
+RFPL,2,wide,1,xg_original,25,0.7,6.105990318784449,False,False
+RFPL,2,wide,1,xg_original,50,0.8,4.604620555170456,False,False
+RFPL,2,wide,1,xg_original,75,1.0,2.9779151161690596,False,False
+RFPL,2,wide,1,xg_original,100,1.2,5.444886127731668,False,False
+RFPL,2,wide,1,goals_draw,25,0.5,6.5814268970521494,False,False
+RFPL,2,wide,1,goals_draw,50,0.6,4.583879277598109,False,False
+RFPL,2,wide,1,goals_draw,75,0.9,2.974862854673991,False,False
+RFPL,2,wide,1,goals_draw,100,1.3,3.0115970023470675,False,False
+RFPL,2,wide,1,xg_draw,25,0.9,5.737113158425213,False,False
+RFPL,2,wide,1,xg_draw,50,0.8,4.401977885407891,False,False
+RFPL,2,wide,1,xg_draw,75,1.2,2.8823198062413304,False,False
+RFPL,2,wide,1,xg_draw,100,1.3,4.9973647435035105,False,False
+RFPL,2,wide,2,goals_original,25,0.5,6.624665683188792,False,False
+RFPL,2,wide,2,goals_original,50,0.7,4.9131001825148495,False,False
+RFPL,2,wide,2,goals_original,75,1.1,3.230759994357914,False,False
+RFPL,2,wide,2,goals_original,100,1.1,4.8251887570778695,False,False
+RFPL,2,wide,2,xg_original,25,0.7,6.432472376445148,False,False
+RFPL,2,wide,2,xg_original,50,1.0,4.645659824777395,False,False
+RFPL,2,wide,2,xg_original,75,1.4,3.2180841613488256,False,False
+RFPL,2,wide,2,xg_original,100,1.2,5.87440509450772,False,False
+RFPL,2,wide,2,goals_draw,25,0.5,6.5529020658901205,False,False
+RFPL,2,wide,2,goals_draw,50,0.8,4.75021835895082,False,False
+RFPL,2,wide,2,goals_draw,75,1.2,3.1843832039473736,False,False
+RFPL,2,wide,2,goals_draw,100,1.2,3.591882399297308,False,False
+RFPL,2,wide,2,xg_draw,25,0.7,6.254314336758044,False,False
+RFPL,2,wide,2,xg_draw,50,0.9,4.537328382233805,False,False
+RFPL,2,wide,2,xg_draw,75,1.6,3.1903773774165245,False,False
+RFPL,2,wide,2,xg_draw,100,1.4,4.8899852247552715,False,False
